@@ -795,7 +795,9 @@
 	]
 	quest.61ECCCEC00B2978B.title: "Osmium Compressor"
 	quest.627D591C705A8727.quest_desc: [
-		"The Melter (on top of a fuelled &eHeater&r) melts ores and metal into liquid."
+		"Put the Melter &odirectly on top of&r the &eHeater&r. It melts ores and metal into liquid."
+		"The Heater burns &esolid fuel&r like a furnace: right-click it and add coal, charcoal, logs or blaze rods. &cIt does not take lava.&r"
+		"Want lava instead? Swap the Heater for a &6Seared Fuel Tank&r under the Melter and right-click the tank with a lava bucket."
 		"Melting raw ore gives &amore metal&r than a furnace. The &9Metallurgic Infuser&r needs a Melter as a part."
 	]
 	quest.627D591C705A8727.title: "Melter"
