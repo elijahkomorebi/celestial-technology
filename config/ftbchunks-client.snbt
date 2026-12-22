@@ -1,0 +1,6 @@
+{
+	minimap: {
+		# Celestial Technology uses Xaero's Minimap; FTB Chunks' map is still available on J for claiming.
+		enabled: false
+	}
+}

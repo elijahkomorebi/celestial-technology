@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01b_foundry"
+	icon: { id: "modernfoundry:smeltery_controller" }
+	id: "1457B10CC194A98F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "09ED2129BB267A93"
+			dependencies: ["0094D37D1F351C35"]
+			icon: { id: "modernfoundry:pickaxe" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "498FEF001B90DA62", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "49CDA6FBFD83EB9A", type: "xp", xp: 10 }
+				{ id: "5FC715D12F81DF38", type: "item", item: { count: 1, id: "modernfoundry:materials_and_you" } }
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "3EBB85AE47E6D08F"
+			dependencies: ["09ED2129BB267A93"]
+			tasks: [
+				{ id: "36015D04E7D266CF", type: "item", item: { count: 1, id: "modernfoundry:crafting_station" }, count: 1L }
+			]
+			rewards: [
+				{ id: "730C370EA4148173", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: -0.72d
+		}
+		{
+			id: "11B386C7B8DD15E9"
+			dependencies: ["3EBB85AE47E6D08F"]
+			tasks: [
+				{ id: "10E8DCE642914C85", type: "item", item: { count: 1, id: "modernfoundry:part_builder" }, count: 1L }
+				{ id: "63F2CF50F2B51DE9", type: "item", item: { count: 1, id: "modernfoundry:pattern" }, count: 8L }
+			]
+			rewards: [
+				{ id: "48547232AA31DE27", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: -0.72d
+		}
+		{
+			id: "4147FAAB5119AA62"
+			dependencies: ["11B386C7B8DD15E9"]
+			tasks: [
+				{ id: "5E118F5A748D6199", type: "item", item: { count: 1, id: "modernfoundry:tinker_station" }, count: 1L }
+			]
+			rewards: [
+				{ id: "792ABC6E769BD1CA", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -0.79d
+		}
+		{
+			id: "22622312CFB69263"
+			dependencies: ["4147FAAB5119AA62"]
+			icon: { id: "modernfoundry:pickaxe" }
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "0D676C1B6928B301", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:foundry_pickaxes)" } } }
+			]
+			rewards: [
+				{ id: "334E2647DAA963CB", type: "xp", xp: 40 }
+			]
+			x: 8.00d
+			y: -0.79d
+		}
+		{
+			id: "27E2360FD2BD7425"
+			dependencies: ["22622312CFB69263"]
+			icon: { id: "modernfoundry:hand_axe" }
+			optional: true
+			tasks: [
+				{ id: "4337AAF24EF0B13C", type: "item", count: 4L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:foundry_tools)" } } }
+			]
+			rewards: [
+				{ id: "1DEDD1CA4CB7E549", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -1.27d
+		}
+		{
+			id: "596C237F14518485"
+			dependencies: ["09ED2129BB267A93"]
+			tasks: [
+				{ id: "2053506A6441D976", type: "item", item: { count: 1, id: "modernfoundry:grout" }, count: 16L }
+			]
+			rewards: [
+				{ id: "65E6E48B18FD25B7", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 0.72d
+		}
+		{
+			id: "459903F9EAAFE5F1"
+			dependencies: ["596C237F14518485"]
+			tasks: [
+				{ id: "559891C05003735D", type: "item", item: { count: 1, id: "modernfoundry:seared_brick" }, count: 32L }
+			]
+			rewards: [
+				{ id: "587B87242E7FBD13", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 0.72d
+		}
+		{
+			id: "627D591C705A8727"
+			dependencies: ["459903F9EAAFE5F1"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "75C6557472595169", type: "item", item: { count: 1, id: "modernfoundry:seared_melter" }, count: 1L }
+				{ id: "02CE6290B353C16C", type: "item", item: { count: 1, id: "modernfoundry:seared_heater" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5E0194C03506F2CF", type: "xp", xp: 40 }
+			]
+			x: 6.00d
+			y: 0.79d
+		}
+		{
+			id: "177F6F1022264353"
+			dependencies: ["627D591C705A8727"]
+			tasks: [
+				{ id: "5B05C232987F5AD7", type: "item", item: { count: 1, id: "modernfoundry:seared_table" }, count: 1L }
+				{ id: "5A88C49D36478B2C", type: "item", item: { count: 1, id: "modernfoundry:seared_basin" }, count: 1L }
+				{ id: "2E2B248BFCB0784B", type: "item", item: { count: 1, id: "modernfoundry:seared_faucet" }, count: 2L }
+			]
+			rewards: [
+				{ id: "055FD91E7BD7E7CB", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 0.79d
+		}
+		{
+			id: "02B363B5E4219F90"
+			dependencies: ["177F6F1022264353"]
+			icon: { id: "modernfoundry:plate_cast" }
+			tasks: [
+				{ id: "087DC9042CEA5AB9", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:plate_casts)" } } }
+			]
+			rewards: [
+				{ id: "1D4C1C9D9D7F40C5", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: 0.30d
+		}
+		{
+			id: "14D22734A94C1BDA"
+			dependencies: ["02B363B5E4219F90"]
+			icon: { id: "ad_astra:iron_plate" }
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "2090A1441F12C55F", type: "item", count: 16L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/iron)" } } }
+			]
+			rewards: [
+				{ id: "6904055C91FA779B", type: "xp", xp: 50 }
+			]
+			x: 12.00d
+			y: -0.88d
+		}
+		{
+			id: "4C476C5A9005D781"
+			dependencies: ["177F6F1022264353"]
+			tasks: [
+				{ id: "239E152D0437233A", type: "item", item: { count: 1, id: "modernfoundry:smeltery_controller" }, count: 1L }
+			]
+			rewards: [
+				{ id: "28936B915D041938", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: 1.75d
+		}
+		{
+			id: "5CB03E0FB91BA294"
+			dependencies: ["4C476C5A9005D781"]
+			optional: true
+			tasks: [
+				{ id: "1F97EE481D31C8E5", type: "item", item: { count: 1, id: "modernfoundry:rose_gold_ingot" }, count: 4L }
+				{ id: "7CF7C43DA26A874E", type: "item", item: { count: 1, id: "modernfoundry:slimesteel_ingot" }, count: 4L }
+			]
+			rewards: [
+				{ id: "25C8491C12C52F11", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: 0.70d
+		}
+		{
+			id: "36F1044400CB78F3"
+			dependencies: ["14D22734A94C1BDA", "67A16FA7729BB124"]
+			icon: { id: "ad_astra:steel_plate" }
+			tasks: [
+				{ id: "3E7FCDBC2824867E", type: "item", count: 16L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/steel)" } } }
+			]
+			rewards: [
+				{ id: "1EC0EF7C0D29000A", type: "xp", xp: 50 }
+			]
+			x: 14.00d
+			y: -0.88d
+		}
+		{
+			id: "4F9C49CC89DCB0C9"
+			dependencies: ["4C476C5A9005D781"]
+			optional: true
+			tasks: [
+				{ id: "473233E7DB6B5AA3", type: "item", item: { count: 1, id: "modernfoundry:cobalt_ingot" }, count: 4L }
+			]
+			rewards: [
+				{ id: "6E80695EB117DD67", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: 2.15d
+		}
+		{
+			id: "30302B22CAF69D2E"
+			dependencies: ["4F9C49CC89DCB0C9"]
+			optional: true
+			tasks: [
+				{ id: "0F961E753BA6F435", type: "item", item: { count: 1, id: "modernfoundry:manyullyn_ingot" }, count: 4L }
+			]
+			rewards: [
+				{ id: "2492155D028E8D36", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: 2.15d
+		}
+		{
+			id: "4BFD367EFF30B21F"
+			dependencies: ["4C476C5A9005D781"]
+			optional: true
+			tasks: [
+				{ id: "6DED856FF0731258", type: "item", item: { count: 1, id: "modernfoundry:foundry_controller" }, count: 1L }
+			]
+			rewards: [
+				{ id: "67F2D6496EB03926", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: 3.60d
+		}
+	]
+}

@@ -1,0 +1,12 @@
+name = "Mekanism Extra"
+filename = "mekanism_extras-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HUZkxNTQ/versions/pAhRkKkn/mekanism_extras-1.21.1-1.4.2.jar"
+hash-format = "sha512"
+hash = "5a2bdcbf163ecf4c55e5eb02a52fec592d5cf263bc62821c11d49e91f9ca714a5df4b31a6a778d5530bd2e2404e807ce11375490eb0e45fe249e06d67eeab360"
+
+[update.modrinth]
+mod-id = "HUZkxNTQ"
+version = "pAhRkKkn"

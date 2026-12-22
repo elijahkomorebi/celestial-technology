@@ -1,0 +1,316 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_mystical"
+	icon: { id: "mysticalagriculture:inferium_seeds" }
+	id: "12EF2C1BC822D37F"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "02758BA30C856B03"
+			dependencies: ["3E18A5DAB0E0B823"]
+			icon: { id: "mysticalagriculture:inferium_essence" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "410058C333855CD2", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "2357E6015582D2F7", type: "xp", xp: 10 }
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "33A48A3A7113E21F"
+			dependencies: ["3E18A5DAB0E0B823", "02758BA30C856B03"]
+			tasks: [
+				{ id: "39DD2B2C796F633E", type: "item", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, count: 32L }
+			]
+			rewards: [
+				{ id: "2717E5F525FF39F6", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 0.00d
+		}
+		{
+			id: "2DCE97B103B7DBC2"
+			dependencies: ["33A48A3A7113E21F"]
+			tasks: [
+				{ id: "46C5204039AC8BA7", type: "item", item: { count: 1, id: "mysticalagriculture:prosperity_shard" }, count: 8L }
+			]
+			rewards: [
+				{ id: "197AAC7A891C3203", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: -0.72d
+		}
+		{
+			id: "2BBFFB38090E6119"
+			dependencies: ["2DCE97B103B7DBC2"]
+			tasks: [
+				{ id: "50BBCE867BBC4237", type: "item", item: { count: 1, id: "mysticalagriculture:infusion_crystal" }, count: 1L }
+			]
+			rewards: [
+				{ id: "62BAC842B721E5A6", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -1.45d
+		}
+		{
+			id: "0B1554DCB9372713"
+			dependencies: ["33A48A3A7113E21F"]
+			tasks: [
+				{ id: "48147A9810CEA00E", type: "item", item: { count: 1, id: "mysticalagriculture:inferium_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5FDCB3D4E0E4412C", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 0.72d
+		}
+		{
+			id: "33ACE893C368836C"
+			dependencies: ["0B1554DCB9372713", "2DCE97B103B7DBC2"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "03224D83C42F6096", type: "item", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, count: 1L }
+				{ id: "31B2FB7493933232", type: "item", item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }, count: 8L }
+			]
+			rewards: [
+				{ id: "76F8CE32EE294016", type: "xp", xp: 75 }
+			]
+			x: 6.00d
+			y: 0.00d
+		}
+		{
+			id: "567F5A94B6D11FB7"
+			dependencies: ["2BBFFB38090E6119"]
+			tasks: [
+				{ id: "47731361BE6FFC68", type: "item", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, count: 16L }
+			]
+			rewards: [
+				{ id: "1478CA4AECDF7757", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -3.62d
+		}
+		{
+			id: "118E224E02DCE009"
+			dependencies: ["567F5A94B6D11FB7"]
+			tasks: [
+				{ id: "5E384A195BE8CBB8", type: "item", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, count: 16L }
+			]
+			rewards: [
+				{ id: "7090A3A358E7AA27", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -4.59d
+		}
+		{
+			id: "6BFFC81CC9D03533"
+			dependencies: ["118E224E02DCE009"]
+			tasks: [
+				{ id: "1FEC5CFAEFBC9F67", type: "item", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, count: 16L }
+			]
+			rewards: [
+				{ id: "15116920F80DAEF2", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: -4.59d
+		}
+		{
+			id: "2F089360E8305F9C"
+			dependencies: ["6BFFC81CC9D03533", "4079ADBBEE49FF96"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "240691DAA7F21741", type: "item", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, count: 8L }
+			]
+			rewards: [
+				{ id: "3D8DDB0DB97E73FA", type: "xp", xp: 150 }
+			]
+			x: 14.00d
+			y: -6.04d
+		}
+		{
+			id: "2017774AB58FE118"
+			dependencies: ["2F089360E8305F9C", "5A5DA4F5A0043793"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "046BF7F8AFDB1646", type: "item", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, count: 4L }
+			]
+			rewards: [
+				{ id: "1CDCCA87C8B3DC9B", type: "xp", xp: 250 }
+			]
+			x: 16.00d
+			y: -7.49d
+		}
+		{
+			id: "31352F6C5EEBBE75"
+			dependencies: ["33ACE893C368836C"]
+			tasks: [
+				{ id: "4D1AD746D1115A21", type: "item", item: { count: 1, id: "mysticalagriculture:iron_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "737686826AFE6D97", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -2.17d
+		}
+		{
+			id: "100994786A984708"
+			dependencies: ["31352F6C5EEBBE75"]
+			tasks: [
+				{ id: "7FAC6F2DEB4A0532", type: "item", item: { count: 1, id: "mysticalagriculture:osmium_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "637EE02B4DC73A7F", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -1.69d
+		}
+		{
+			id: "3FED19E695DCB3BD"
+			dependencies: ["6BFFC81CC9D03533"]
+			optional: true
+			tasks: [
+				{ id: "6082EB2048342B87", type: "item", item: { count: 1, id: "mysticalagriculture:steel_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "091825929A7469FA", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: -4.59d
+		}
+		{
+			id: "6F716EBF40EF5DEB"
+			dependencies: ["6BFFC81CC9D03533"]
+			optional: true
+			tasks: [
+				{ id: "459B3A6CD8DD3190", type: "item", item: { count: 1, id: "mysticalagriculture:fluix_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "3806D0C18B577C8B", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: -3.14d
+		}
+		{
+			id: "3B99CE62D2C3E83A"
+			dependencies: ["2F089360E8305F9C"]
+			optional: true
+			tasks: [
+				{ id: "2F256076B5862791", type: "item", item: { count: 1, id: "mysticalagriculture:uranium_seeds" }, count: 1L }
+			]
+			rewards: [
+				{ id: "09BD697B1EDA190B", type: "xp", xp: 25 }
+			]
+			x: 16.00d
+			y: -6.04d
+		}
+		{
+			id: "2344924DF9783F80"
+			dependencies: ["0B1554DCB9372713"]
+			tasks: [
+				{ id: "610161E591AB88FA", type: "item", item: { count: 1, id: "botanypots:terracotta_botany_pot" }, count: 4L }
+			]
+			rewards: [
+				{ id: "3CF362A4D9D9AA2D", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 1.45d
+		}
+		{
+			id: "3B88B87C7D655E0D"
+			dependencies: ["2344924DF9783F80"]
+			icon: { id: "botanypots:terracotta_hopper_botany_pot" }
+			tasks: [
+				{ id: "5D958AE7A8711393", type: "item", count: 4L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:hopper_botany_pots)" } } }
+			]
+			rewards: [
+				{ id: "29C959C90AC92DEC", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 3.62d
+		}
+		{
+			id: "52D052F2DE2C9F6C"
+			dependencies: ["33ACE893C368836C", "37905F46A291BDDD"]
+			optional: true
+			tasks: [
+				{ id: "3202DBC82478B995", type: "item", item: { count: 1, id: "mysticalagriculture:harvester" }, count: 1L }
+			]
+			rewards: [
+				{ id: "31254F655C9AE97C", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -0.72d
+		}
+		{
+			id: "617E18CF69FC5AD9"
+			dependencies: ["567F5A94B6D11FB7"]
+			optional: true
+			tasks: [
+				{ id: "4D2939921DD368E8", type: "item", item: { count: 1, id: "mysticalagriculture:inferium_growth_accelerator" }, count: 1L }
+			]
+			rewards: [
+				{ id: "2D9F543CB59EC995", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -3.14d
+		}
+		{
+			id: "7A8650DCF56D6F0E"
+			dependencies: ["33ACE893C368836C"]
+			optional: true
+			tasks: [
+				{ id: "31FD7C8177A43F75", type: "item", item: { count: 1, id: "mysticalagriculture:soulium_dagger" }, count: 1L }
+			]
+			rewards: [
+				{ id: "4CDC716587D175A1", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 0.73d
+		}
+		{
+			id: "58CD4D82EBF8A75E"
+			dependencies: ["33ACE893C368836C", "33970A8B3304EF55"]
+			icon: { id: "mysticalautomation:infuser" }
+			optional: true
+			tasks: [
+				{ id: "164B010D3F950F36", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:mystical_automation)" } } }
+			]
+			rewards: [
+				{ id: "4CAFDC8BD35B4C3D", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 2.17d
+		}
+		{
+			id: "154D0F525F0E52DC"
+			dependencies: ["2F089360E8305F9C"]
+			tasks: [
+				{ id: "5418D9C1E2170A0B", type: "item", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, count: 1L }
+			]
+			rewards: [
+				{ id: "345B13595675C8ED", type: "xp", xp: 25 }
+			]
+			x: 16.00d
+			y: -4.59d
+		}
+		{
+			id: "6AECEA8BD486D4DB"
+			dependencies: ["154D0F525F0E52DC"]
+			optional: true
+			tasks: [
+				{ id: "5A0315FB705C6292", type: "item", item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }, count: 4L }
+			]
+			rewards: [
+				{ id: "30667E4B0F1232F2", type: "xp", xp: 25 }
+			]
+			x: 18.00d
+			y: -4.59d
+		}
+	]
+}

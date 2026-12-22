@@ -1,0 +1,150 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01c_survival"
+	icon: { id: "farmersdelight:cooking_pot" }
+	id: "457865C85FC58EED"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "446940EE1FFBE632"
+			dependencies: ["5DE7318A2B2A27BF"]
+			icon: { id: "minecraft:zombie_head" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "28DCD94FF8691EC0", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "5523E4E996C2A9AC", type: "xp", xp: 10 }
+				{ id: "63115BAE1F2265D9", type: "item", item: { count: 1, id: "solonion:food_book" } }
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "7421F95D9DDF8C07"
+			dependencies: ["446940EE1FFBE632"]
+			tasks: [
+				{ id: "670CA6A866E180D4", type: "item", item: { count: 1, id: "farmersdelight:cutting_board" }, count: 1L }
+				{ id: "06C93CD2E1BE587E", type: "item", item: { count: 1, id: "farmersdelight:flint_knife" }, count: 1L }
+			]
+			rewards: [
+				{ id: "683C7F8674081B0D", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: -0.72d
+		}
+		{
+			id: "27366C979A7C5EBD"
+			dependencies: ["446940EE1FFBE632"]
+			tasks: [
+				{ id: "0892D89F863F394F", type: "item", item: { count: 1, id: "farmersdelight:tomato" }, count: 4L }
+				{ id: "279BC077A98CCD13", type: "item", item: { count: 1, id: "farmersdelight:cabbage" }, count: 4L }
+				{ id: "2FD268FE9272FFD6", type: "item", item: { count: 1, id: "farmersdelight:onion" }, count: 4L }
+				{ id: "1880D45DF3C03828", type: "item", item: { count: 1, id: "farmersdelight:rice" }, count: 4L }
+			]
+			rewards: [
+				{ id: "1AA71668F95ECC12", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 0.72d
+		}
+		{
+			id: "45C8277DE6F4DB96"
+			dependencies: ["7421F95D9DDF8C07", "27366C979A7C5EBD"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "498FD29415F02526", type: "item", item: { count: 1, id: "farmersdelight:cooking_pot" }, count: 1L }
+				{ id: "401AE45283668D08", type: "item", item: { count: 1, id: "farmersdelight:stove" }, count: 1L }
+			]
+			rewards: [
+				{ id: "6A3EAA504740E6F9", type: "xp", xp: 30 }
+			]
+			x: 4.00d
+			y: 0.00d
+		}
+		{
+			id: "0C70C4BA7198A33D"
+			dependencies: ["45C8277DE6F4DB96"]
+			tasks: [
+				{ id: "38578F5281A6429C", type: "item", item: { count: 1, id: "farmersdelight:beef_stew" }, count: 1L }
+				{ id: "33264C6013718DD3", type: "item", item: { count: 1, id: "farmersdelight:vegetable_soup" }, count: 1L }
+				{ id: "0CE498D00890B698", type: "item", item: { count: 1, id: "farmersdelight:cooked_rice" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5021C5D3F1718C8C", type: "xp", xp: 30 }
+			]
+			x: 6.00d
+			y: -0.72d
+		}
+		{
+			id: "2DD5A0DDFD56B88F"
+			dependencies: ["0C70C4BA7198A33D"]
+			optional: true
+			tasks: [
+				{ id: "1A2D6250F0E93169", type: "item", item: { count: 1, id: "solonion:lunchbox" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5E6D0B161D077AAF", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -0.79d
+		}
+		{
+			id: "706DE774C770799E"
+			dependencies: ["45C8277DE6F4DB96"]
+			tasks: [
+				{ id: "5228793B011D3FA7", type: "item", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, count: 1L }
+			]
+			rewards: [
+				{ id: "0D1CC54A4AC06118", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 0.72d
+		}
+		{
+			id: "72A73652683B0FB4"
+			dependencies: ["706DE774C770799E", "7EF3136EA0A37B0C"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "38B8D1011FCCBC69", type: "item", item: { count: 1, id: "mekanism:nutritional_liquifier" }, count: 1L }
+			]
+			rewards: [
+				{ id: "01BF238DCBD6180E", type: "xp", xp: 50 }
+			]
+			x: 8.00d
+			y: 0.79d
+		}
+		{
+			id: "057C852DEFF672F6"
+			dependencies: ["72A73652683B0FB4"]
+			icon: { id: "mekanism:canteen" }
+			tasks: [
+				{ id: "1C71E84069744C00", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:canteens)" } } }
+			]
+			rewards: [
+				{ id: "30C7D9A3DC274201", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: 0.79d
+		}
+		{
+			id: "0C5AAF7497BC858F"
+			dependencies: ["057C852DEFF672F6", "1B1A68981010A4E9"]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "450EA5D234873BB6", type: "item", item: { count: 1, id: "mekanism:module_nutritional_injection_unit" }, count: 1L }
+			]
+			rewards: [
+				{ id: "7915EBDD57222D1D", type: "xp", xp: 300 }
+			]
+			x: 12.00d
+			y: 0.79d
+		}
+	]
+}

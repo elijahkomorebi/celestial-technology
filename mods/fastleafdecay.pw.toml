@@ -1,0 +1,12 @@
+name = "FastLeafDecay"
+filename = "fastleafdecay-neoforge-2.2.0-[MC 1.20.5-1.21.4].jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FnE6S0Zk/versions/hWCQbEV7/fastleafdecay-neoforge-2.2.0-%5BMC%201.20.5-1.21.4%5D.jar"
+hash-format = "sha512"
+hash = "83e5c3ed1fa3b57c5009e8952908c36bb26eecead783af4e0fe183659a7992994effe592bce7e28c8d341b4bc824473fa9708e102e483ba5d6a40783d6812037"
+
+[update.modrinth]
+mod-id = "FnE6S0Zk"
+version = "hWCQbEV7"

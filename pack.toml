@@ -1,0 +1,13 @@
+name = "Celestial Technology"
+author = "elijah"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6fe575ade447dd70ec88a1f64e5ef98a51ada209fae156a1a9d49414eb724d11"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

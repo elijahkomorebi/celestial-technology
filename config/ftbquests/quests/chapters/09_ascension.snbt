@@ -1,0 +1,245 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "09_ascension"
+	icon: { id: "kubejs:celestial_core" }
+	id: "7A4D56AF1B4027A8"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1050C24E4C7AC0F5"
+			dependencies: ["05D1680792B6F510"]
+			icon: { id: "kubejs:stellar_alloy" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "2F64DACFBE96E5C4", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "66739CA242B2F0EB", type: "xp", xp: 10 }
+			]
+			x: 0.00d
+			y: 3.00d
+		}
+		{
+			id: "72FA967C3868ED7A"
+			dependencies: ["05D1680792B6F510", "4079ADBBEE49FF96", "1050C24E4C7AC0F5"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "2A7EDEF1A98A82B6", type: "item", item: { count: 1, id: "mekanism:ultimate_control_circuit" }, count: 4L }
+			]
+			rewards: [
+				{ id: "7032A8B37E505B53", type: "xp", xp: 200 }
+			]
+			x: 2.00d
+			y: 0.00d
+		}
+		{
+			id: "4F1E3A88B1CBB98B"
+			dependencies: ["72FA967C3868ED7A"]
+			tasks: [
+				{ id: "33B45194D1CE959C", type: "item", item: { count: 1, id: "mekanism:ultimate_energy_cube" }, count: 1L }
+				{ id: "745A5D2ADC96044E", type: "item", item: { count: 1, id: "mekanism:ultimate_universal_cable" }, count: 8L }
+			]
+			rewards: [
+				{ id: "7D9F420659F89F78", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: -1.50d
+		}
+		{
+			id: "024C492536374F9C"
+			dependencies: ["4F1E3A88B1CBB98B"]
+			icon: { id: "mekanism:ultimate_smelting_factory" }
+			tasks: [
+				{ id: "2564091F2B2D8BE9", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:ultimate_factories)" } } }
+			]
+			rewards: [
+				{ id: "58932E1F03E00801", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -1.50d
+		}
+		{
+			id: "1B1A68981010A4E9"
+			dependencies: ["72FA967C3868ED7A", "5B1C119371880BD9"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "34C4FF5C4D6DC195", type: "item", item: { count: 1, id: "mekanism:mekasuit_helmet" }, count: 1L }
+				{ id: "19B966E16F62C7FD", type: "item", item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }, count: 1L }
+				{ id: "41D68237FE5EABE4", type: "item", item: { count: 1, id: "mekanism:mekasuit_pants" }, count: 1L }
+				{ id: "4C9B35FD1879F1D0", type: "item", item: { count: 1, id: "mekanism:mekasuit_boots" }, count: 1L }
+			]
+			rewards: [
+				{ id: "521454837BC9F3FE", type: "xp", xp: 500 }
+			]
+			x: 4.00d
+			y: 0.00d
+		}
+		{
+			id: "55ADF04A34A8F9A5"
+			dependencies: ["1B1A68981010A4E9", "5B1C119371880BD9"]
+			tasks: [
+				{ id: "064D2D2D4A6841DB", type: "item", item: { count: 1, id: "mekanism:meka_tool" }, count: 1L }
+			]
+			rewards: [
+				{ id: "6E23B9370EAF514B", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 0.00d
+		}
+		{
+			id: "5F553361CE510D6A"
+			dependencies: ["55ADF04A34A8F9A5"]
+			icon: { id: "mekaweapons:meka_tana" }
+			optional: true
+			tasks: [
+				{ id: "4788AE421374E10A", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:meka_weapons)" } } }
+			]
+			rewards: [
+				{ id: "61B089C1E2DD383D", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 0.00d
+		}
+		{
+			id: "28796ECB0E1CB965"
+			dependencies: ["72FA967C3868ED7A"]
+			tasks: [
+				{ id: "2F65FCC45F95365C", type: "item", item: { count: 1, id: "mekanismgenerators:fusion_reactor_frame" }, count: 30L }
+			]
+			rewards: [
+				{ id: "31D2D721CCB9024E", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 1.50d
+		}
+		{
+			id: "2E812DA69A3993C7"
+			dependencies: ["28796ECB0E1CB965", "5A5DA4F5A0043793"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "74737EB9B15A5DAE", type: "item", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, count: 1L }
+			]
+			rewards: [
+				{ id: "227FA1CA2FF992A1", type: "xp", xp: 600 }
+			]
+			x: 6.00d
+			y: 1.50d
+		}
+		{
+			id: "053446C5FEC15B04"
+			dependencies: ["2E812DA69A3993C7"]
+			tasks: [
+				{ id: "532D936A95D1AE2C", type: "item", item: { count: 1, id: "mekanism:laser" }, count: 3L }
+				{ id: "6F2BC355ED08FAE2", type: "item", item: { count: 1, id: "mekanism:laser_amplifier" }, count: 1L }
+			]
+			rewards: [
+				{ id: "09463F1032767500", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 1.50d
+		}
+		{
+			id: "6B7D24B62B7F221B"
+			dependencies: ["02B0899BAB2084A1", "216F807EBA3DB82A", "1050C24E4C7AC0F5"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "4492035B3EB48546", type: "item", item: { count: 1, id: "mekanism:sps_casing" }, count: 30L }
+				{ id: "00C9A9B3848E9DF4", type: "item", item: { count: 1, id: "mekanism:sps_port" }, count: 2L }
+				{ id: "5E5916B783809C6A", type: "item", item: { count: 1, id: "mekanism:supercharged_coil" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5B25C704233CECA0", type: "xp", xp: 800 }
+			]
+			x: 2.00d
+			y: 4.50d
+		}
+		{
+			id: "16A63955E73AC22A"
+			dependencies: ["6B7D24B62B7F221B"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "4A6A3580D13BE0B8", type: "item", item: { count: 1, id: "mekanism:pellet_antimatter" }, count: 4L }
+			]
+			rewards: [
+				{ id: "7C2654F70854325F", type: "xp", xp: 800 }
+			]
+			x: 4.00d
+			y: 4.50d
+		}
+		{
+			id: "2DEC306A6F93C5A2"
+			dependencies: ["72FA967C3868ED7A"]
+			optional: true
+			tasks: [
+				{ id: "3205DF8337909F4A", type: "item", item: { count: 1, id: "mekanism_extras:absolute_control_circuit" }, count: 1L }
+			]
+			rewards: [
+				{ id: "561533201366A0F6", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 3.00d
+		}
+		{
+			id: "2F465136EC8DB8FC"
+			dependencies: ["2DEC306A6F93C5A2"]
+			optional: true
+			tasks: [
+				{ id: "48750E96AF249A2D", type: "item", item: { count: 1, id: "mekanism_extras:ingot_naquadah" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0C9D055D54BE163A", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 3.00d
+		}
+		{
+			id: "3FB5A50C2E918656"
+			dependencies: ["2F465136EC8DB8FC", "16A63955E73AC22A"]
+			shape: "hexagon"
+			optional: true
+			tasks: [
+				{ id: "72324B45E26AD655", type: "item", item: { count: 1, id: "mekanism_extras:infinite_control_circuit" }, count: 1L }
+			]
+			rewards: [
+				{ id: "2B1AEBDAF21D8433", type: "xp", xp: 1000 }
+			]
+			x: 8.00d
+			y: 3.50d
+		}
+		{
+			id: "7364FDC4B37AB927"
+			dependencies: ["216F807EBA3DB82A", "4079ADBBEE49FF96", "1758CBB3DC301292", "1050C24E4C7AC0F5"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "337C823F7E3D8551", type: "item", item: { count: 1, id: "kubejs:stellar_alloy" }, count: 4L }
+			]
+			rewards: [
+				{ id: "39839C047B56E43E", type: "xp", xp: 500 }
+			]
+			x: 2.00d
+			y: 6.00d
+		}
+		{
+			id: "15660BBC694A5DA1"
+			dependencies: ["7364FDC4B37AB927", "16A63955E73AC22A", "07D217BFBE439DEB", "2017774AB58FE118", "4F43C9A237F2653D"]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{ id: "525A677E58B0A9CA", type: "item", item: { count: 1, id: "kubejs:celestial_core" }, count: 1L }
+			]
+			rewards: [
+				{ id: "050B9165842A8CFA", type: "xp", xp: 5000 }
+				{ id: "471123C2533A9404", type: "item", item: { count: 1, id: "mekanism:creative_energy_cube" } }
+			]
+			x: 8.50d
+			y: 6.25d
+		}
+	]
+}

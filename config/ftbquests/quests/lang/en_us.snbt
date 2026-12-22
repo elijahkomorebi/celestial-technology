@@ -1,0 +1,962 @@
+{
+	chapter.12EF2C1BC822D37F.chapter_subtitle: [
+		"Grow your resources"
+	]
+	chapter.12EF2C1BC822D37F.title: "&aMystical Agriculture"
+	chapter.1457B10CC194A98F.chapter_subtitle: [
+		"Forge your own tools; cast the plates Mekanism needs"
+	]
+	chapter.1457B10CC194A98F.title: "&6The Foundry"
+	chapter.234E420BA64BD3A5.chapter_subtitle: [
+		"Digital storage and autocrafting"
+	]
+	chapter.234E420BA64BD3A5.title: "&dApplied Energistics 2"
+	chapter.24CCAD5FE20982CC.chapter_subtitle: [
+		"Start here: your first day and the basics"
+	]
+	chapter.24CCAD5FE20982CC.title: "&bLiftoff"
+	chapter.2A31C4645E9ED4C7.chapter_subtitle: [
+		"Generators, Powah, fission and turbines"
+	]
+	chapter.2A31C4645E9ED4C7.title: "&ePower \\& Reactors"
+	chapter.434E87153BA0177A.chapter_subtitle: [
+		"Moving things around, and making it look good"
+	]
+	chapter.434E87153BA0177A.title: "&3Logistics \\& Building"
+	chapter.43FB60B853C3B22F.chapter_subtitle: [
+		"Rockets, oxygen and alien metals"
+	]
+	chapter.43FB60B853C3B22F.title: "&6Ad Astra: To the Stars"
+	chapter.457865C85FC58EED.chapter_subtitle: [
+		"Stay alive, eat well, and eventually stop worrying about food"
+	]
+	chapter.457865C85FC58EED.title: "&cHearth \\& Hunger"
+	chapter.4E97889E210F214B.chapter_subtitle: [
+		"From 2x to 5x"
+	]
+	chapter.4E97889E210F214B.title: "&9Mekanism: Ore Processing"
+	chapter.730528EE5410FAAF.chapter_subtitle: [
+		"Steel, circuits and your first machines"
+	]
+	chapter.730528EE5410FAAF.title: "&9Mekanism: Foundations"
+	chapter.7A4D56AF1B4027A8.chapter_subtitle: [
+		"The endgame of every mod"
+	]
+	chapter.7A4D56AF1B4027A8.title: "&5Celestial Ascension"
+	file.0000000000000001.title: "Celestial Technology"
+	quest.00049AD507E6CDE9.quest_desc: [
+		"Converts heated sodium (or resistive heater energy) into steam. Pairs perfectly with fission."
+	]
+	quest.00049AD507E6CDE9.title: "Thermoelectric Boiler"
+	quest.0094D37D1F351C35.quest_desc: [
+		"Planks, sticks, a crafting table. Tip: &eCrafting Tweaks&r adds rotate/balance/clear buttons to the grid."
+	]
+	quest.0094D37D1F351C35.title: "Crafting Table"
+	quest.00998B91AFBD8315.quest_desc: [
+		"Can't find oil? Mekanism &eBioethanol&r (Bio Fuel + Water in a PRC) can also be refined into rocket fuel in this pack."
+	]
+	quest.00998B91AFBD8315.title: "Bio Route"
+	quest.00F1406608BFEEF4.quest_desc: [
+		"Every journey starts with wood. Grab 16 logs of any kind."
+	]
+	quest.00F1406608BFEEF4.title: "Punch a Tree"
+	quest.024C492536374F9C.title: "Ultimate Factory"
+	quest.02758BA30C856B03.quest_desc: [
+		"Grow resources instead of mining them. Seeds are crafted on the &eInfusion Altar&r from essence and the material itself."
+		""
+		"Essence tiers: &eInferium&r -> &aPrudentium&r -> &6Tertium&r -> &bImperium&r -> &cSupremium&r -> &5Insanium&r."
+		"In this pack Supremium is made with Mekanism and Insanium needs Ostrum from Mars."
+		""
+		"&7Unlocked by: Mystical Beginnings.&r"
+	]
+	quest.02758BA30C856B03.title: "Mystical Agriculture"
+	quest.02B0899BAB2084A1.quest_desc: [
+		"Needed for SPS casings and antimatter in the endgame."
+	]
+	quest.02B0899BAB2084A1.title: "Plutonium \\& Polonium"
+	quest.02B363B5E4219F90.quest_desc: [
+		"Your first cast: craft a &eBlank Sand Cast&r with &e2 iron ingots&r into a single-use &ePlate Sand Cast&r."
+		"Cast one plate with it, then pour molten gold around that plate for a reusable &6Plate Cast&r."
+	]
+	quest.02B363B5E4219F90.title: "Plate Cast"
+	quest.03FCB0032A8FF5EA.quest_desc: [
+		"Acid rain, extreme heat. Grab the &5Calorite&r and get out."
+	]
+	quest.03FCB0032A8FF5EA.title: "Hellscape"
+	quest.042988DF0DF595C1.quest_desc: [
+		"&9Mekanism&r is the main path of Celestial Technology. Almost every other chapter needs something from here."
+		""
+		"&eThe plan:&r power -> Metallurgic Infuser -> Steel and Circuits -> Enrichment Chamber (2x ores) -> alloys -> Elite Circuits."
+		"&eElite Control Circuits&r unlock the &6NASA Workbench&r (space), and &eAdvanced Circuits&r unlock the &dME Controller&r (AE2)."
+		""
+		"&7Unlocked by: Something Blue (osmium) and Iron Plates (The Foundry).&r"
+	]
+	quest.042988DF0DF595C1.title: "Mekanism: Foundations"
+	quest.04A2545014B61F9C.quest_desc: [
+		"&eM&r: Xaero's World Map.  &eY&r: Minimap settings."
+		"&eK&r: toggle shaders. &eO&r: shader pack menu (Complementary is preinstalled)."
+		"&eJ&r: FTB Chunks claim map (claim and force-load chunks)."
+		"&eMiddle-click&r in an inventory: sort it (Inventory Sorter)."
+		"&eShift + right-click&r a chest with an empty hand: pick it up (Carry On)."
+	]
+	quest.04A2545014B61F9C.title: "Know Your Keys"
+	quest.053446C5FEC15B04.title: "Ignition"
+	quest.057C852DEFF672F6.quest_desc: [
+		"Fill it with Nutritional Paste and drink when you're hungry."
+	]
+	quest.057C852DEFF672F6.title: "Canteen"
+	quest.05D1680792B6F510.quest_desc: [
+		"&6Desh&r is needed for &eUltimate Control Circuits&r, &eMEGA 1M&r components and the Tier 2 rocket."
+		"Mekanism ores also generate on the planets (Mekanism: Ad Astra Ores)."
+	]
+	quest.05D1680792B6F510.title: "Desh"
+	quest.07453329DFBCB7D3.quest_desc: [
+		"A 4x4 multiblock (up to 18 tall) that turns &bWater&r into &fBrine&r and Brine into &bLithium&r. Heat helps!"
+	]
+	quest.07453329DFBCB7D3.title: "Thermal Evaporation"
+	quest.07D217BFBE439DEB.quest_desc: [
+		"Requires &5Calorite Plates&r from Venus."
+	]
+	quest.07D217BFBE439DEB.title: "256M Component (Calorite)"
+	quest.080F181F594E7FD0.quest_desc: [
+		"Massive heat and steam. &cThey can melt down.&r Keep coolant flowing, set a redstone logic adapter to SCRAM on high damage, and start with a low burn rate."
+	]
+	quest.080F181F594E7FD0.title: "Fission Reactor"
+	quest.0822446F50AD050D.quest_desc: [
+		"Bigger and better pattern providers, drives, interfaces and more."
+	]
+	quest.0822446F50AD050D.title: "Extended AE"
+	quest.084BD955E8E44EED.quest_desc: [
+		"Cells hold items. Bigger cells: more bytes. Partition them in the &eCell Workbench&r."
+	]
+	quest.084BD955E8E44EED.title: "Storage Cells"
+	quest.091139B79A794D65.quest_desc: [
+		"Radiation is real in Mekanism. Wear this before playing with uranium!"
+	]
+	quest.091139B79A794D65.title: "Hazmat Suit"
+	quest.09622E9685E8B593.quest_desc: [
+		"Infused alloy + &bdiamond&r infusion. Crush diamonds in the Enrichment Chamber for compressed diamond."
+	]
+	quest.09622E9685E8B593.title: "Reinforced Alloy"
+	quest.0973317F1D1D4517.quest_desc: [
+		"Store waste safely, or better: process it into &aPlutonium&r and &dPolonium&r pellets with a &eSolar Neutron Activator&r and &eIsotopic Centrifuge&r."
+	]
+	quest.0973317F1D1D4517.title: "Radioactive Waste"
+	quest.09C603720E885CD9.quest_desc: [
+		"Grab some iron. There is no vein miner here: mine smart, or build a &6Vein Hammer&r in The Foundry."
+		"Hold on to it: the &6Smeltery&r turns iron into the &eplates&r that Mekanism needs."
+	]
+	quest.09C603720E885CD9.title: "Iron Age"
+	quest.09ED2129BB267A93.quest_desc: [
+		"&6Modern Foundry&r (a port of &6Tinkers' Construct&r) is the &oonly&r way to get tools past stone in this pack."
+		"Iron, gold, diamond and netherite tools, paxels and other mods' tools are &cdisabled&r."
+		""
+		"&eThe plan:&r Crafting Station -> Part Builder -> Tinker Station -> your first modular pickaxe."
+		"Then Grout -> Seared Bricks -> Melter -> Casting Table -> &ecast iron plates&r."
+		""
+		"&eIron Plates&r and the &eSeared Melter&r unlock &9Mekanism&r. Seared Bricks also build Mystical Agriculture's altar."
+		"Read &6Materials and You&r for every material's stats and traits."
+	]
+	quest.09ED2129BB267A93.title: "The Foundry"
+	quest.0B1554DCB9372713.quest_desc: [
+		"Plant on farmland. Higher tier farmland boosts essence drops of inferium seeds."
+	]
+	quest.0B1554DCB9372713.title: "Inferium Seeds"
+	quest.0B49413363180EE8.quest_desc: [
+		"Move channels, items, power and fluids through a single cable. Better P2P adds a nice manager GUI."
+	]
+	quest.0B49413363180EE8.title: "P2P Tunnels"
+	quest.0B7B6EA949F95749.quest_desc: [
+		"Fills sealed rooms with breathable air: build a moon base!"
+	]
+	quest.0B7B6EA949F95749.title: "Oxygen Distributor"
+	quest.0B91C4AD1C58B5DF.quest_desc: [
+		"Any Furnator, Magmator, Thermo Generator or Solar Panel from Powah."
+	]
+	quest.0B91C4AD1C58B5DF.title: "Powah Generators"
+	quest.0C3F1B3F1F83639E.quest_desc: [
+		"Doubles your ores: raw ore in, 2 dust out. Also turns coal into &8compressed carbon&r and redstone into compressed redstone for the infuser."
+	]
+	quest.0C3F1B3F1F83639E.title: "Enrichment Chamber"
+	quest.0C44BFEA0EAFE461.quest_desc: [
+		"Point-to-point teleportation. Later get a &ePortable Teleporter&r."
+	]
+	quest.0C44BFEA0EAFE461.title: "Teleporter"
+	quest.0C5AAF7497BC858F.quest_desc: [
+		"Install it in your &5MekaSuit&r helmet. It feeds you Nutritional Paste automatically whenever you're hungry."
+		"From here on, food is just another production line."
+	]
+	quest.0C5AAF7497BC858F.title: "Never Eat Again"
+	quest.0C64EDF5AF203CC7.quest_desc: [
+		"A 3x4x3 multiblock (36 blocks) burning &aUraninite&r. Cool it with ice or dry ice, and feed redstone/carbon for a boost."
+		"Grow the uraninite with &aMystical Agriculture&r and it runs forever (next quest)."
+	]
+	quest.0C64EDF5AF203CC7.title: "Powah Reactor"
+	quest.0C70C4BA7198A33D.quest_desc: [
+		"Three different meals. Each new food counts toward your diet bonus."
+	]
+	quest.0C70C4BA7198A33D.title: "Variety Is Life"
+	quest.0D146B8EF0F4A27B.title: "Rocket Parts"
+	quest.0FA5477A92EBB7B7.quest_desc: [
+		"Join all connected Sophisticated chests/barrels into one searchable storage."
+	]
+	quest.0FA5477A92EBB7B7.title: "Storage Controller"
+	quest.0FBE227DFD50ECD8.quest_desc: [
+		"Crushes ingots back to dust and makes &7bio fuel&r from plant matter."
+	]
+	quest.0FBE227DFD50ECD8.title: "Crusher"
+	quest.100994786A984708.quest_desc: [
+		"Infinite osmium for your Mekanism empire."
+	]
+	quest.100994786A984708.title: "Osmium Seeds"
+	quest.1050C24E4C7AC0F5.quest_desc: [
+		"The endgame of every mod, unlocked by space metals."
+		"&6Desh&r: Ultimate circuits. &cOstrum&r: Fusion. &5Calorite&r: Antimatter and Stellar Alloy."
+		""
+		"The final goal is the &dCelestial Core&r."
+		""
+		"&7Unlocked by: Desh.&r"
+	]
+	quest.1050C24E4C7AC0F5.title: "Celestial Ascension"
+	quest.118E224E02DCE009.title: "Tertium"
+	quest.11B386C7B8DD15E9.quest_desc: [
+		"Carve &epatterns&r into tool parts made of wood, stone, flint or bone. Each material has its own traits."
+	]
+	quest.11B386C7B8DD15E9.title: "Part Builder"
+	quest.11FD416817943452.quest_desc: [
+		"Optional helpers for moving items, fluids, energy and chemicals around your base."
+		"Pick what you like: &eLaserIO&r is easy and powerful, &eSuper Factory Manager&r is programmable."
+		""
+		"The lower branch is all about &dbuilding&r: chisels, XTones, AntiBlocks and Framed Blocks."
+	]
+	quest.11FD416817943452.title: "Logistics \\& Building"
+	quest.125CDC16004C3929.quest_desc: [
+		"Keeps items stocked automatically."
+	]
+	quest.125CDC16004C3929.title: "ME Requester"
+	quest.126BDB40617DC33B.quest_desc: [
+		"Burns hydrogen or, much better, &eEthylene&r."
+	]
+	quest.126BDB40617DC33B.title: "Gas-Burning Generator"
+	quest.14547ABA56E65B77.quest_desc: [
+		"Coal or charcoal. You'll also need lots of it as &8Carbon&r for Mekanism steel."
+	]
+	quest.14547ABA56E65B77.title: "Fuel"
+	quest.14D22734A94C1BDA.quest_desc: [
+		"&eIron Plates&r replace iron ingots in hoppers, pistons, buckets, minecarts, cauldrons, shields and more."
+		"With a Melter they unlock the &9Metallurgic Infuser&r: the start of Mekanism."
+	]
+	quest.14D22734A94C1BDA.title: "Iron Plates"
+	quest.151EE12FCC7DA251.quest_desc: [
+		"Refines Oil (or Bioethanol) into &eFuel&r."
+	]
+	quest.151EE12FCC7DA251.title: "Fuel Refinery"
+	quest.154D0F525F0E52DC.quest_desc: [
+		"Unbreakable infusion crystal."
+	]
+	quest.154D0F525F0E52DC.title: "Master Infusion Crystal"
+	quest.15660BBC694A5DA1.quest_desc: [
+		"Stellar Alloy, Antimatter, a 256M MEGA component, an Insanium block and a whole Tier 4 rocket."
+		""
+		"&6You have mastered the stars. Congratulations!&r"
+	]
+	quest.15660BBC694A5DA1.title: "Celestial Core"
+	quest.16A63955E73AC22A.title: "Antimatter"
+	quest.1716CC325558C213.quest_desc: [
+		"Store &eenergy&r in ME cells, and use the &eFlux Accessor&r to pull it out anywhere."
+	]
+	quest.1716CC325558C213.title: "Applied Flux"
+	quest.1758CBB3DC301292.quest_desc: [
+		"Combines items, e.g. dust + cobble into ore. Later used for &dStellar Alloy&r."
+	]
+	quest.1758CBB3DC301292.title: "Combiner"
+	quest.177F6F1022264353.quest_desc: [
+		"Faucet + Casting Table: pour metal into casts. A Casting Basin makes blocks."
+	]
+	quest.177F6F1022264353.title: "Casting"
+	quest.17BA4B87AB560B1D.quest_desc: [
+		"Store &aMekanism chemicals&r in your ME system!"
+	]
+	quest.17BA4B87AB560B1D.title: "Applied Mekanistics"
+	quest.17F333C7C8970B14.quest_desc: [
+		"&bOsmium&r is the backbone of Mekanism. Find it between y=-30 and y=70."
+		"This unlocks the &9Mekanism: Foundations&r chapter, the main path of the pack."
+	]
+	quest.17F333C7C8970B14.title: "Something Blue"
+	quest.1819B805508AD381.quest_desc: [
+		"A crafting CPU multiblock handles autocrafting requests. Add co-processors for parallel jobs."
+	]
+	quest.1819B805508AD381.title: "Crafting CPU"
+	quest.187D94A8CB874AB6.title: "Tier 2 Rocket"
+	quest.1898F0EFC6126DF6.title: "ME Drive"
+	quest.189C40DD84461B32.quest_desc: [
+		"Program your logistics with a tiny scripting language. Incredibly powerful once you learn it."
+	]
+	quest.189C40DD84461B32.title: "Super Factory Manager"
+	quest.1911A85237762605.quest_desc: [
+		"The ME Controller needs an &eAdvanced Control Circuit&r. Each controller block powers 32 channels per face."
+	]
+	quest.1911A85237762605.title: "ME Controller (Mekanized)"
+	quest.1ABC55192D3FCF0C.quest_desc: [
+		"Upgradable chests and barrels. Hook them together with a &eStorage Controller&r for one big inventory."
+	]
+	quest.1ABC55192D3FCF0C.title: "Sophisticated Storage"
+	quest.1AE5C61CC25CFF58.title: "Oxygen Loader"
+	quest.1B1A68981010A4E9.quest_desc: [
+		"The best armor in the pack. Install modules with the &eModification Station&r."
+	]
+	quest.1B1A68981010A4E9.title: "MekaSuit"
+	quest.1CFFDD9350FED9AF.quest_desc: [
+		"Makes &7Substrate&r, &fHDPE&r (via ethylene) and more. HDPE is needed for MekaSuit parts."
+	]
+	quest.1CFFDD9350FED9AF.title: "Pressurized Reaction Chamber"
+	quest.1E68D8C26914C423.quest_desc: [
+		"Smelting ores and cooking food. Mekanism's &eEnergized Smelter&r replaces it later."
+	]
+	quest.1E68D8C26914C423.title: "Furnace"
+	quest.2017774AB58FE118.quest_desc: [
+		"Insanium Essence needs &cOstrum Nuggets&r from Mars around the recipe."
+	]
+	quest.2017774AB58FE118.title: "Insanium (Mars Required)"
+	quest.216F807EBA3DB82A.quest_desc: [
+		"&5Calorite&r is needed for &eSPS casings&r (antimatter), &eMEGA 256M&r, &dStellar Alloy&r and the Tier 4 rocket."
+	]
+	quest.216F807EBA3DB82A.title: "Calorite"
+	quest.22622312CFB69263.quest_desc: [
+		"Build a modular pickaxe. Flint or stone heads are fine for now; once you can cast metal, an &7iron&r head mines diamonds."
+	]
+	quest.22622312CFB69263.title: "A Pick of Your Own"
+	quest.22897F9A0E89DEEA.quest_desc: [
+		"Place it on a &eLaunch Pad&r, fuel it, get in and press &eSpace&r. Next stop: the Moon!"
+	]
+	quest.22897F9A0E89DEEA.title: "Tier 1 Rocket"
+	quest.2344924DF9783F80.quest_desc: [
+		"Grow crops in a pot. Hopper botany pots auto-export, perfect for compact essence farms."
+	]
+	quest.2344924DF9783F80.title: "Botany Pots"
+	quest.23A21C0DBBCCBE35.quest_desc: [
+		"Washes dirty slurry with water into clean slurry."
+	]
+	quest.23A21C0DBBCCBE35.title: "Chemical Washer"
+	quest.24F5EBD3D5A07F95.quest_desc: [
+		"Mines ores in a huge radius without leaving holes. Add filters for exactly what you want."
+	]
+	quest.24F5EBD3D5A07F95.title: "Digital Miner"
+	quest.255075245ABB84BC.quest_desc: [
+		"&bMEGA Cells&r: storage up to 256M. Here, the bigger components need &6space metals&r."
+	]
+	quest.255075245ABB84BC.title: "MEGA Cells"
+	quest.265312D24532D516.title: "Fluix Crystal"
+	quest.267DB685A1D4BC6D.title: "Chemical Card"
+	quest.27366C979A7C5EBD.quest_desc: [
+		"Wild tomatoes, cabbages, onions and rice grow around the world. Plant them on &6Rich Soil&r for faster growth."
+	]
+	quest.27366C979A7C5EBD.title: "New Crops"
+	quest.27E2360FD2BD7425.quest_desc: [
+		"Hand axe, mattock, sword, sledge hammer, excavator, vein hammer... Make four Foundry tools of any kind."
+		"Add &emodifiers&r (redstone for speed, quartz for damage, lapis for luck) in the Tinker Station."
+	]
+	quest.27E2360FD2BD7425.title: "Tool Belt"
+	quest.286A491178930989.title: "The Red Planet"
+	quest.28796ECB0E1CB965.title: "Fusion Reactor Frame"
+	quest.2922D01265EFF421.quest_desc: [
+		"Moves energy. Upgrade them later for more throughput."
+	]
+	quest.2922D01265EFF421.title: "Universal Cable"
+	quest.296C5EBFF4F872B9.quest_desc: [
+		"A digital storage network with autocrafting. It can drive your whole Mekanism factory once it's running."
+		""
+		"&eThe plan:&r find a meteorite -> Charger + Inscriber -> Processors -> ME Controller -> Drive, Terminal, Cells -> autocrafting."
+		"The Inscriber needs Mekanism &7Steel&r and the Controller needs an &eAdvanced Control Circuit&r."
+		""
+		"&7Unlocked by: Steel.&r"
+	]
+	quest.296C5EBFF4F872B9.title: "Applied Energistics 2"
+	quest.2BBFFB38090E6119.quest_desc: [
+		"Upgrades essence to the next tier in the crafting grid (4 essence around the crystal)."
+	]
+	quest.2BBFFB38090E6119.title: "Infusion Crystal"
+	quest.2CB5DB261EDABEDE.quest_desc: [
+		"Everything here runs on &eFE&r (Mekanism shows it as Joules, it is all compatible)."
+		"&eEarly:&r Heat/Solar generators and &bPowah&r. &eMid:&r Gas-burning generators on ethylene, the Induction Matrix. &eLate:&r Fission + Turbine, then Fusion (Ascension chapter)."
+		""
+		"&7Unlocked by: Universal Cable.&r"
+	]
+	quest.2CB5DB261EDABEDE.title: "Power"
+	quest.2D5DD29F16022683.quest_desc: [
+		"Requires &cOstrum Plates&r from Mars."
+	]
+	quest.2D5DD29F16022683.title: "16M Component (Ostrum)"
+	quest.2DCE97B103B7DBC2.quest_desc: [
+		"From &fProsperity Ore&r. Used for seed bases and crystals."
+	]
+	quest.2DCE97B103B7DBC2.title: "Prosperity Shards"
+	quest.2DD5A0DDFD56B88F.quest_desc: [
+		"Holds several foods and always feeds you the one you have eaten least recently, which keeps your diet varied."
+	]
+	quest.2DD5A0DDFD56B88F.title: "Lunchbox"
+	quest.2DD5B142BCBA8FDC.quest_desc: [
+		"Iron + Gold energized together."
+	]
+	quest.2DD5B142BCBA8FDC.title: "Energized Steel"
+	quest.2DEC306A6F93C5A2.quest_desc: [
+		"Beyond ultimate: &bAbsolute&r, &5Supreme&r, &dCosmic&r and &cInfinite&r tiers of everything."
+	]
+	quest.2DEC306A6F93C5A2.title: "Mekanism Extras"
+	quest.2DF5230F0B9CB963.quest_desc: [
+		"Dig down a little, grab cobblestone and make a stone pickaxe."
+	]
+	quest.2DF5230F0B9CB963.title: "Stone Age"
+	quest.2E5DA802F16BD527.quest_desc: [
+		"Requires &6Desh Plates&r from the Moon."
+	]
+	quest.2E5DA802F16BD527.title: "1M Component (Desh)"
+	quest.2E812DA69A3993C7.quest_desc: [
+		"Needs &cOstrum Plates&r. Fuel with &bDeuterium&r + &aTritium&r and ignite with a &eLaser&r + &eLaser Amplifier&r."
+	]
+	quest.2E812DA69A3993C7.title: "Fusion Reactor (Ostrum)"
+	quest.2F089360E8305F9C.quest_desc: [
+		"In this pack &cSupremium Essence&r is made in the &eMetallurgic Infuser&r: 4 Imperium Essence + &5Refined Obsidian&r infusion."
+	]
+	quest.2F089360E8305F9C.title: "Supremium (Mekanized!)"
+	quest.2F1C11EBD8FBA3C7.quest_desc: [
+		"Stores power. Configure sides with the &eConfigurator&r or the side-config tab in the GUI."
+	]
+	quest.2F1C11EBD8FBA3C7.title: "Energy Cube"
+	quest.2F465136EC8DB8FC.quest_desc: [
+		"Found in the End. Powers the Naquadah reactor."
+	]
+	quest.2F465136EC8DB8FC.title: "Naquadah"
+	quest.2FD2567A15EBA384.quest_desc: [
+		"Ore + &eSulfuric Acid&r -> Dirty Slurry. The heart of 5x."
+	]
+	quest.2FD2567A15EBA384.title: "Chemical Dissolution Chamber"
+	quest.30183E96FD361B54.quest_desc: [
+		"Item pipes with color-based routing. Pair with a &eLogistical Sorter&r."
+	]
+	quest.30183E96FD361B54.title: "Logistical Transporters"
+	quest.30302B22CAF69D2E.quest_desc: [
+		"Cobalt alloyed with ancient debris: the hardest-hitting Foundry metal."
+	]
+	quest.30302B22CAF69D2E.title: "Manyullyn"
+	quest.307F5229B9F8928B.quest_desc: [
+		"You got one for starting! Sophisticated Backpacks can be upgraded with magnet, pickup, feeding and void upgrades, and tiered up to netherite."
+	]
+	quest.307F5229B9F8928B.title: "Pack It Up"
+	quest.31352F6C5EEBBE75.title: "Iron Seeds"
+	quest.31C658FAF7F446BD.quest_desc: [
+		"Any food will do. &eAppleSkin&r shows hunger and saturation on your HUD."
+	]
+	quest.31C658FAF7F446BD.title: "Don't Starve"
+	quest.31F42611982D5D71.quest_desc: [
+		"Find a meteorite (use a &eMeteorite Compass&r) to get &bCertus Quartz&r, Sky Stone and the &e4 inscriber presses&r inside."
+		"Grab the &bBudding Certus&r too and grow more quartz."
+	]
+	quest.31F42611982D5D71.title: "Meteorites"
+	quest.31FE7BE1FD752083.quest_desc: [
+		"A huge multiblock battery (3x3x3 up to 18x18x18). Cells add capacity, providers add throughput."
+	]
+	quest.31FE7BE1FD752083.title: "Induction Matrix"
+	quest.32845C623866B3EE.quest_desc: [
+		"Oil wells generate in oceans and deserts. Bucket it or pump it with a Mekanism &eElectric Pump&r."
+	]
+	quest.32845C623866B3EE.title: "Find Oil"
+	quest.332A085A65C5D8B5.quest_desc: [
+		"Charges certus quartz. Charged certus + redstone + quartz in water = &5Fluix&r."
+	]
+	quest.332A085A65C5D8B5.title: "Charger"
+	quest.33970A8B3304EF55.quest_desc: [
+		"Any Mekanism factory. They process many items at once."
+	]
+	quest.33970A8B3304EF55.title: "Factories"
+	quest.33A48A3A7113E21F.title: "Inferium Essence"
+	quest.33ACE893C368836C.quest_desc: [
+		"Both are built from &6Seared Bricks&r (The Foundry)."
+		"Place 8 pedestals around the altar (2 blocks apart) and right-click with a &eWand&r (or a redstone signal) to craft resource seeds."
+	]
+	quest.33ACE893C368836C.title: "Infusion Altar"
+	quest.342EF56C2DF2795E.title: "Gravity Normalizer"
+	quest.34BCC2599B4AC103.quest_desc: [
+		"Grow your Energized Steel instead of charging it in the Orb."
+	]
+	quest.34BCC2599B4AC103.title: "Energized Steel Seeds"
+	quest.356AED16DD5BB743.quest_desc: [
+		"Welcome to the Moon. Bring food, oxygen and a way home (your rocket comes with you)."
+	]
+	quest.356AED16DD5BB743.title: "One Small Step"
+	quest.35811B25300DD9C3.quest_desc: [
+		"Blocks hostile mob spawns in a huge radius around your base."
+	]
+	quest.35811B25300DD9C3.title: "Megatorch"
+	quest.35BC65008422DE00.quest_desc: [
+		"Flight-capable heat-proof space armor."
+	]
+	quest.35BC65008422DE00.title: "Jet Suit"
+	quest.35D20B4FADE1666C.quest_desc: [
+		"Mekanism's power tool: fast, vein-mines, and it's a sword too."
+	]
+	quest.35D20B4FADE1666C.title: "Atomic Disassembler"
+	quest.36F1044400CB78F3.quest_desc: [
+		"Melt Mekanism &7Steel&r and cast it into plates. Every &9Steel Casing&r needs four."
+	]
+	quest.36F1044400CB78F3.title: "Steel Plates"
+	quest.37905F46A291BDDD.quest_desc: [
+		"Copper/Iron infused with redstone. Used in tier-2 everything."
+	]
+	quest.37905F46A291BDDD.title: "Infused Alloy"
+	quest.37F70A2921256351.quest_desc: [
+		"The top Powah tier, as a crop (added by Mystical Agradditions)."
+	]
+	quest.37F70A2921256351.title: "Nitro Crystal Seeds"
+	quest.39FF7C7A4FBA5CF6.quest_desc: [
+		"Osmium infused with redstone. Also needed for the &dAE2 Inscriber&r."
+	]
+	quest.39FF7C7A4FBA5CF6.title: "Basic Control Circuit"
+	quest.3A3CC2A0B65A8E50.quest_desc: [
+		"Presses ingots into &7plates&r. You'll need a lot of &7Steel Plates&r."
+	]
+	quest.3A3CC2A0B65A8E50.title: "Compressor"
+	quest.3A79591D82449B6C.quest_desc: [
+		"3x more efficient rocket fuel."
+	]
+	quest.3A79591D82449B6C.title: "Cryo Fuel"
+	quest.3B88B87C7D655E0D.quest_desc: [
+		"&eHopper Botany Pots&r harvest by themselves and push the output into whatever is below them."
+		"Chain them into a chest, an ME interface or straight into a Powah reactor for fully passive resources."
+	]
+	quest.3B88B87C7D655E0D.title: "Fully Passive"
+	quest.3B99CE62D2C3E83A.title: "Uranium Seeds"
+	quest.3BC5FC44B2A81423.quest_desc: [
+		"Clean slurry -> Crystals -> Shards -> Clumps -> Dirty Dust -> Dust -> &65 Ingots per ore&r!"
+	]
+	quest.3BC5FC44B2A81423.title: "5x: Chemical Crystallizer"
+	quest.3C0234178DFE2579.quest_desc: [
+		"Built with &eIron Plates&r and a &6Seared Melter&r from The Foundry."
+		"The &eMetallurgic Infuser&r infuses items with &8Carbon&r, &cRedstone&r, &bDiamond&r and more."
+		"Feed coal/charcoal for carbon and redstone for, well, redstone. Power it with a generator (see the next quests)."
+	]
+	quest.3C0234178DFE2579.title: "Metallurgic Infuser"
+	quest.3DC35A09BB984473.title: "Advanced Solar Generator"
+	quest.3E18A5DAB0E0B823.quest_desc: [
+		"&aInferium Ore&r drops &aInferium Essence&r, the start of &aMystical Agriculture&r. It is common underground."
+		"This unlocks the &aMystical Agriculture&r chapter."
+	]
+	quest.3E18A5DAB0E0B823.title: "Mystical Beginnings"
+	quest.3E37A55DC0060FA1.quest_desc: [
+		"Ore + &fOxygen&r -> 3 Clumps. Crush clumps into dirty dust, enrich into dust, smelt."
+		"Get oxygen from an &eElectrolytic Separator&r."
+	]
+	quest.3E37A55DC0060FA1.title: "3x: Purification Chamber"
+	quest.3EBB85AE47E6D08F.quest_desc: [
+		"A crafting table that keeps its items and shows adjacent chests."
+	]
+	quest.3EBB85AE47E6D08F.title: "Crafting Station"
+	quest.3FB5A50C2E918656.title: "Infinite Circuit"
+	quest.3FDF2AB2B6147B30.quest_desc: [
+		"6 planks per log plus sawdust."
+	]
+	quest.3FDF2AB2B6147B30.title: "Precision Sawmill"
+	quest.3FED19E695DCB3BD.title: "Steel Seeds"
+	quest.4079ADBBEE49FF96.quest_desc: [
+		"Reinforced alloy + &5Refined Obsidian&r infusion. Refined Obsidian dust comes from the &eOsmium Compressor&r."
+	]
+	quest.4079ADBBEE49FF96.title: "Atomic Alloy"
+	quest.40F1D279EC15B4A2.title: "Cards"
+	quest.4147FAAB5119AA62.quest_desc: [
+		"Combine parts into tools. A pickaxe is a &ePick Head&r + &eTool Handle&r + &eTool Binding&r."
+		"Tools never fully break: repair them here with more of their material."
+	]
+	quest.4147FAAB5119AA62.title: "Tinker Station"
+	quest.43D0C2C6BCC5204D.quest_desc: [
+		"Laser Nodes beam items, fluids, energy and &aMekanism chemicals&r between inventories. Link nodes with the wrench, then insert cards."
+	]
+	quest.43D0C2C6BCC5204D.title: "LaserIO"
+	quest.446940EE1FFBE632.quest_desc: [
+		"&cDifficulty is always Hard.&r Hunger can kill you, and mobs hit harder."
+		"&6Champions:&r some mobs spawn with a coloured name: &auncommon&r, &9rare&r, &depic&r or &6legendary&r. They are tougher, faster and have extra abilities, and drop better loot. Epic and legendary ones are announced in chat."
+		"&eDiet:&r eating many &edifferent&r foods (Spice of Life) gives you bonus hearts and buffs. Check your progress in the &eFood Book&r."
+		""
+		"&eThe plan:&r farm and cook now. Later, Mekanism makes &dNutritional Paste&r from any food, and the &5MekaSuit&r feeds you automatically: food stops being a problem and it's all factory."
+	]
+	quest.446940EE1FFBE632.title: "Survive"
+	quest.44B37132FEA0C0D4.quest_desc: [
+		"Required for the &dME Controller&r."
+	]
+	quest.44B37132FEA0C0D4.title: "Advanced Control Circuit"
+	quest.44C70B7247BF9BC0.quest_desc: [
+		"Put blocks in the &eRechiseled Chisel&r to pick from thousands of variants, many with &bconnected textures&r."
+		"Rechiseled and &eChipped&r are linked: you can reach Chipped variants from the chisel too."
+	]
+	quest.44C70B7247BF9BC0.title: "Chisel It"
+	quest.44DCA100266F0A98.quest_desc: [
+		"More power the higher you place it."
+	]
+	quest.44DCA100266F0A98.title: "Wind Generator"
+	quest.459903F9EAAFE5F1.quest_desc: [
+		"The building material of the smeltery. &aMystical Agriculture&r's Infusion Altar needs Seared Bricks blocks too."
+	]
+	quest.459903F9EAAFE5F1.title: "Seared Bricks"
+	quest.45C8277DE6F4DB96.quest_desc: [
+		"Cook proper meals over a stove or campfire. Meals restore a lot of hunger and count as new foods for your diet."
+	]
+	quest.45C8277DE6F4DB96.title: "Cooking Pot"
+	quest.4667D7D38F3E4DD8.quest_desc: [
+		"Wirelessly teleports items, fluids, chemicals, heat and energy across any distance and dimension."
+	]
+	quest.4667D7D38F3E4DD8.title: "Quantum Entangloporter"
+	quest.48F405A558423BD5.quest_desc: [
+		"Place many blocks at once. Also check out &eConstruction Sticks&r."
+	]
+	quest.48F405A558423BD5.title: "Building Gadgets"
+	quest.4951DB3D28C53EC7.title: "Bio-Generator"
+	quest.49CDE9633EB8FE50.quest_desc: [
+		"A tiny robot friend that picks up items and smelts for you."
+	]
+	quest.49CDE9633EB8FE50.title: "Robit"
+	quest.4A83DEEF9955DEEA.quest_desc: [
+		"Upgrade a machine in place into a &efactory&r: multiple slots, same machine."
+	]
+	quest.4A83DEEF9955DEEA.title: "Tier Installers"
+	quest.4ABA81D568FDED3F.title: "Closest to the Sun"
+	quest.4AE65F319456376A.quest_desc: [
+		"Free power while the sun is up."
+	]
+	quest.4AE65F319456376A.title: "Solar Generator"
+	quest.4B8840C46DF4B5F7.quest_desc: [
+		"&bPowah&r is a simple, scalable power mod. Energizing Rods around the Orb charge items into &eEnergized Steel&r, Crystals and more."
+	]
+	quest.4B8840C46DF4B5F7.title: "Powah: Energizing Orb"
+	quest.4BFD367EFF30B21F.quest_desc: [
+		"The Nether version of the smeltery, built from &8Scorched Bricks&r. It gives byproducts when melting ores."
+	]
+	quest.4BFD367EFF30B21F.title: "Scorched Foundry"
+	quest.4C476C5A9005D781.quest_desc: [
+		"A multiblock: controller + seared brick walls + a drain and a fuel tank. Melts many items at once and &6alloys&r metals."
+	]
+	quest.4C476C5A9005D781.title: "Smeltery"
+	quest.4C7260B29DACDB0C.quest_desc: [
+		"Blazing, Niotic and Spirited Crystal seeds: the materials for higher Powah tiers. Any one completes the quest."
+	]
+	quest.4C7260B29DACDB0C.title: "Crystal Seeds"
+	quest.4CE7BBA33311C798.title: "Processors"
+	quest.4D70BA43566AFEDB.quest_desc: [
+		"Rockets are assembled here. In this pack it needs &eElite Control Circuits&r."
+	]
+	quest.4D70BA43566AFEDB.title: "NASA Workbench (Mekanized)"
+	quest.4DA5A6A7D9DA0941.quest_desc: [
+		"Mekanism machines are built from &bOsmium&r, &7Steel&r and &cRedstone&r."
+	]
+	quest.4DA5A6A7D9DA0941.title: "Osmium Ingot"
+	quest.4F1E3A88B1CBB98B.title: "Ultimate Tier"
+	quest.4F43C9A237F2653D.title: "Tier 4 Rocket"
+	quest.4F9C49CC89DCB0C9.quest_desc: [
+		"Cobalt ore is found in the Nether. A great mining-speed material."
+	]
+	quest.4F9C49CC89DCB0C9.title: "Cobalt"
+	quest.500EF8FBBA171129.title: "Tier 3 Rocket"
+	quest.50A49EAA3934FFED.quest_desc: [
+		"Fill it with hydrogen from the separator. Up, up and away!"
+	]
+	quest.50A49EAA3934FFED.title: "Jetpack"
+	quest.511FF496EC4DA00A.quest_desc: [
+		"Mekanism uses copper for &eInfused Alloy&r, and AE2 and Ad Astra use it too."
+	]
+	quest.511FF496EC4DA00A.title: "Copper"
+	quest.521561F04273A12E.quest_desc: [
+		"Converts gases <-> liquids. Handy for storing and moving chemicals."
+	]
+	quest.521561F04273A12E.title: "Rotary Condensentrator"
+	quest.52200F83C9B85F1B.quest_desc: [
+		"Required for the &6NASA Workbench&r: your ticket to space."
+	]
+	quest.52200F83C9B85F1B.title: "Elite Control Circuit"
+	quest.52D052F2DE2C9F6C.quest_desc: [
+		"Automatically harvests nearby crops."
+	]
+	quest.52D052F2DE2C9F6C.title: "Harvester"
+	quest.5312FE4EF66AA128.quest_desc: [
+		"In this pack the Inscriber needs &7Steel&r and a &eBasic Control Circuit&r."
+	]
+	quest.5312FE4EF66AA128.title: "Inscriber (Mekanized)"
+	quest.532E6CBC593B6403.quest_desc: [
+		"Clean sci-fi tiles and lamps. Perfect for a Mekanism factory floor or a moon base."
+	]
+	quest.532E6CBC593B6403.title: "XTones"
+	quest.53599502D02B31C4.quest_desc: [
+		"Splits water into &bHydrogen&r and &fOxygen&r. Hydrogen fuels jetpacks and gas generators."
+	]
+	quest.53599502D02B31C4.title: "Electrolytic Separator"
+	quest.54AE76973499E253.quest_desc: [
+		"Crafting patterns go into providers next to &eMolecular Assemblers&r. Processing patterns push items into machines (e.g. your Mekanism factories!)."
+	]
+	quest.54AE76973499E253.title: "Pattern Provider + Assembler"
+	quest.558DEE9066990BE4.quest_desc: [
+		"Mekanism can multiply every ore up to &65x&r. Each tier adds a machine in front of the previous chain:"
+		"&72x&r Enrichment -> &73x&r Purification -> &74x&r Chemical Injection -> &75x&r Dissolution + Washing + Crystallizing."
+		""
+		"You don't need all of it right away: 3x is a great midgame target."
+		""
+		"&7Unlocked by: Enrichment Chamber.&r"
+	]
+	quest.558DEE9066990BE4.title: "Ore Processing"
+	quest.55ADF04A34A8F9A5.quest_desc: [
+		"The ultimate tool. Add excavation, &evein-mining&r, silk touch and more modules. Finally, a vein miner!"
+	]
+	quest.55ADF04A34A8F9A5.title: "Meka-Tool"
+	quest.55CDC78087CC5B80.quest_desc: [
+		"Found in meteorite cores. Once you have one, you can copy them with iron blocks."
+	]
+	quest.55CDC78087CC5B80.title: "Inscriber Presses"
+	quest.56053A0CCEF925E3.quest_desc: [
+		"Speed and Energy upgrades stack up to 8 per machine."
+	]
+	quest.56053A0CCEF925E3.title: "Machine Upgrades"
+	quest.564E2149EDC324DB.quest_desc: [
+		"Mason Table, Carpenter's Table, Loom Table and friends: Chipped's crafting stations for its ~7000 decorative blocks."
+	]
+	quest.564E2149EDC324DB.title: "Chipped Workbenches"
+	quest.5658C937C6C1143D.quest_desc: [
+		"&bMekanism: More Machine&r adds the Recycler, Planting Station, Replicator, CNC machines and a huge set of extra factories. Craft any of its machines."
+	]
+	quest.5658C937C6C1143D.title: "More Machines"
+	quest.567F5A94B6D11FB7.title: "Prudentium"
+	quest.58CD4D82EBF8A75E.quest_desc: [
+		"&bMystical Automation&r adds machines that automate infusing, crafting and farming."
+	]
+	quest.58CD4D82EBF8A75E.title: "Mystical Automation"
+	quest.596C237F14518485.quest_desc: [
+		"Gravel + sand + clay. Smelt it into &7Seared Bricks&r."
+	]
+	quest.596C237F14518485.title: "Grout"
+	quest.5991C6C665C64274.quest_desc: [
+		"No oxygen in space. Fill the suit with an &eOxygen Loader&r (or Mekanism oxygen via the Giselle addon)."
+	]
+	quest.5991C6C665C64274.title: "Space Suit"
+	quest.5A5DA4F5A0043793.quest_desc: [
+		"&cOstrum&r is needed for the &eFusion Reactor Controller&r, &eMEGA 16M&r, &aInsanium&r and the Tier 3 rocket."
+	]
+	quest.5A5DA4F5A0043793.title: "Ostrum"
+	quest.5B1C119371880BD9.quest_desc: [
+		"Bio fuel -> Ethylene -> HDPE pellets -> sheets."
+	]
+	quest.5B1C119371880BD9.title: "HDPE Sheets"
+	quest.5B9CB6714FA75C42.quest_desc: [
+		"Turns the steam from your reactor (or boiler) into a LOT of power. Use the JEI multiblock page (Just Enough Mekanism Multiblocks) to plan the size."
+	]
+	quest.5B9CB6714FA75C42.title: "Industrial Turbine"
+	quest.5CB03E0FB91BA294.quest_desc: [
+		"Rose Gold (copper + gold) and Slimesteel make strong early tool heads."
+	]
+	quest.5CB03E0FB91BA294.title: "Alloying"
+	quest.5D00F8B28E07AF40.quest_desc: [
+		"Framed blocks copy the look of any block you right-click into them: slopes, panels, corners, doors and more."
+		"The &eFramed Hammer&r rotates and adjusts them."
+	]
+	quest.5D00F8B28E07AF40.title: "Framed Blocks"
+	quest.5DD9344D07D818F0.title: "Energizing Rods"
+	quest.5DE7318A2B2A27BF.quest_desc: [
+		"Your goal: master &bMekanism&r, build an &dME network&r, grow your resources with &aMystical Agriculture&r, and launch into space with &6Ad Astra&r."
+		""
+		"In this pack the mods are woven together:"
+		"&7- &rAE2 needs Mekanism &esteel&r and &ecircuits&r."
+		"&7- &rRockets need Mekanism &eelite circuits&r."
+		"&7- &rThe endgame of every mod needs &6space metals&r: &6Desh&r (Moon), &cOstrum&r (Mars) and &5Calorite&r (Venus)."
+		""
+		""
+		"&c&lHard mode:&r difficulty is locked to &cHard&r, &6champion&r mobs roam the world, there are &cno iron or diamond tools&r (you forge your own in &6The Foundry&r) and many recipes are harder."
+		""
+		"This chapter walks you through your first day. Each later chapter starts with an &eintro quest&r that tells you what unlocks it."
+		"Look up any recipe with &eR&r and its uses with &eU&r in JEI. Click this quest's checkmark to begin!"
+	]
+	quest.5DE7318A2B2A27BF.quest_subtitle: "Mekanism, AE2, Mystical Agriculture... and the stars"
+	quest.5DE7318A2B2A27BF.title: "Welcome to Celestial Technology"
+	quest.5F553361CE510D6A.quest_desc: [
+		"Meka-Tana and Meka-Bow: modular, energy-hungry weapons."
+	]
+	quest.5F553361CE510D6A.title: "Mekanism Weapons"
+	quest.6005862060BF138B.quest_desc: [
+		"Venus and Mercury are &cHOT&r. You need heat protection."
+	]
+	quest.6005862060BF138B.title: "Netherite Space Suit"
+	quest.60C656489B01DBF2.quest_desc: [
+		"Wireless power across your whole base. Check JEI for how to make Flux Dust."
+	]
+	quest.60C656489B01DBF2.title: "Flux Networks"
+	quest.617E18CF69FC5AD9.quest_desc: [
+		"Place below farmland to speed up crops. Stack several."
+	]
+	quest.617E18CF69FC5AD9.title: "Growth Accelerators"
+	quest.617FCD3A4131D3C7.quest_desc: [
+		"Waystones let you teleport between places you have activated. Villages often have one already."
+	]
+	quest.617FCD3A4131D3C7.title: "Fast Travel"
+	quest.61ECCCEC00B2978B.quest_desc: [
+		"Compresses with osmium. Needed for &bRefined Obsidian&r and &eRefined Glowstone&r."
+	]
+	quest.61ECCCEC00B2978B.title: "Osmium Compressor"
+	quest.627D591C705A8727.quest_desc: [
+		"The Melter (on top of a fuelled &eHeater&r) melts ores and metal into liquid."
+		"Melting raw ore gives &amore metal&r than a furnace. The &9Metallurgic Infuser&r needs a Melter as a part."
+	]
+	quest.627D591C705A8727.title: "Melter"
+	quest.6355831E03429D33.title: "Energy Cell"
+	quest.64831F838A142A91.quest_desc: [
+		"Turns items into gases, e.g. sulfur into sulfur dioxide."
+	]
+	quest.64831F838A142A91.title: "Chemical Oxidizer"
+	quest.64CEDFFCA52CA665.quest_desc: [
+		"A fast electric furnace. Pair with the Enrichment Chamber for a full ore line."
+	]
+	quest.64CEDFFCA52CA665.title: "Energized Smelter"
+	quest.669850D9E1266747.quest_desc: [
+		"Pull nearby items to you. Toggle with the magnet key."
+	]
+	quest.669850D9E1266747.title: "Simple Magnets"
+	quest.67A16FA7729BB124.quest_desc: [
+		"Iron + Carbon = &7Enriched Iron&r. Enriched Iron + Carbon = &7Steel Dust&r. Smelt it into ingots."
+		"Steel is needed everywhere, including &dAE2&r in this pack."
+	]
+	quest.67A16FA7729BB124.title: "Steel"
+	quest.6985499A02680780.title: "Bigger Cells"
+	quest.6AECEA8BD486D4DB.quest_desc: [
+		"Made on the &eAwakening Altar&r with elemental essences."
+	]
+	quest.6AECEA8BD486D4DB.title: "Awakened Supremium"
+	quest.6B7D24B62B7F221B.quest_desc: [
+		"SPS casings need &5Calorite Plates&r. Turns polonium into &dAntimatter&r with enormous amounts of power."
+	]
+	quest.6B7D24B62B7F221B.title: "Supercritical Phase Shifter (Calorite)"
+	quest.6BFFC81CC9D03533.title: "Imperium"
+	quest.6C7B4AA2FC74B4E5.quest_desc: [
+		"Ore + &aHydrogen Chloride&r -> 4 Shards -> Clumps -> ... 4 Ingots."
+	]
+	quest.6C7B4AA2FC74B4E5.title: "4x: Chemical Injection"
+	quest.6E10D8FC4E9363AF.quest_desc: [
+		"Burns any fuel, and produces passive power next to lava. A great first generator."
+	]
+	quest.6E10D8FC4E9363AF.title: "Heat Generator"
+	quest.6EA257C91CD0F74B.title: "Pattern Encoding"
+	quest.6EE4B763CDC171BC.quest_desc: [
+		"Lets the MekaSuit act as a space suit. Also try the fire-proof and acid-rain-proof modules."
+	]
+	quest.6EE4B763CDC171BC.title: "MekaSuit Space Module"
+	quest.6F3B5F32083C1755.quest_desc: [
+		"Feed FE/RF power (from Mekanism cables) into the network."
+	]
+	quest.6F3B5F32083C1755.title: "Energy Acceptor"
+	quest.6F716EBF40EF5DEB.quest_desc: [
+		"Grow fluix for your ME network."
+	]
+	quest.6F716EBF40EF5DEB.title: "Fluix Seeds"
+	quest.706DE774C770799E.quest_desc: [
+		"Put it in your backpack: you eat automatically from it when hungry."
+	]
+	quest.706DE774C770799E.title: "Feeding Upgrade"
+	quest.70BB3FCB88C5E33F.title: "Terminals"
+	quest.70FD990BB24C9DB3.quest_desc: [
+		"Electrolyze brine to get &aChlorine&r + Hydrogen, then combine them in a &eChemical Infuser&r into &aHydrogen Chloride&r."
+	]
+	quest.70FD990BB24C9DB3.title: "Hydrogen Chloride"
+	quest.7131182940D542EE.quest_desc: [
+		"&6Ad Astra&r takes you to the Moon, Mars, Venus, Mercury and Glacio. Each planet has a metal the endgame needs:"
+		"&6Desh&r (Moon), &cOstrum&r (Mars), &5Calorite&r (Venus)."
+		""
+		"You can prepare plates and fuel early, but the &eNASA Workbench&r needs Mekanism &eElite Control Circuits&r."
+		""
+		"&7Unlocked by: Steel.&r"
+	]
+	quest.7131182940D542EE.title: "To the Stars"
+	quest.72A73652683B0FB4.quest_desc: [
+		"Turns &eany&r food into &dNutritional Paste&r. Automate a farm into it and you never cook again."
+	]
+	quest.72A73652683B0FB4.title: "Nutritional Liquifier"
+	quest.72FA967C3868ED7A.quest_desc: [
+		"Atomic Alloy + Elite Circuit + &6Desh Plates&r."
+	]
+	quest.72FA967C3868ED7A.title: "Ultimate Control Circuit (Desh)"
+	quest.7364FDC4B37AB927.quest_desc: [
+		"Combine &dAtomic Alloy&r with 2 &5Calorite Ingots&r in a Mekanism &eCombiner&r."
+	]
+	quest.7364FDC4B37AB927.title: "Stellar Alloy"
+	quest.7421F95D9DDF8C07.quest_desc: [
+		"&eFarmer's Delight&r: cut food, and harvest straw from grass with a knife."
+	]
+	quest.7421F95D9DDF8C07.title: "Cutting Board"
+	quest.77288BFBCB2C99F6.quest_desc: [
+		"Huge multiblock crafting CPUs and powerful pattern providers."
+	]
+	quest.77288BFBCB2C99F6.title: "Advanced AE: Quantum Computer"
+	quest.7741CE8B12190370.quest_desc: [
+		"A launch costs 3 buckets of fuel."
+	]
+	quest.7741CE8B12190370.title: "Rocket Fuel"
+	quest.77D6EFF4F536C2ED.quest_desc: [
+		"Pull items into and push items out of the network. Storage buses expose chests and drawers to the network."
+	]
+	quest.77D6EFF4F536C2ED.title: "Import / Export"
+	quest.781E2FE92907702D.quest_desc: [
+		"Uranium ore -> yellow cake -> uranium oxide -> &aUranium Hexafluoride&r -> &aFissile Fuel&r."
+		"Tip: &aUranium Seeds&r from Mystical Agriculture make your uranium supply passive too."
+	]
+	quest.781E2FE92907702D.title: "Yellow Cake Uranium"
+	quest.78B9A408C33D7839.quest_desc: [
+		"Pumps water (and lava) for your processing lines. Add a filter upgrade to keep the world tidy."
+	]
+	quest.78B9A408C33D7839.title: "Electric Pump"
+	quest.78E29BF14797FE15.title: "Steel Plates"
+	quest.78E97C097EF038DE.quest_desc: [
+		"&aMystical Agriculture&r has built-in Powah crops. &aUraninite Seeds&r grow essence that crafts straight into &aUraninite&r."
+		"Put them in &eHopper Botany Pots&r feeding into your reactor and it never needs fuel again."
+		""
+		"Seed tiers are shown on the tooltip in JEI."
+	]
+	quest.78E97C097EF038DE.title: "Passive Reactor Fuel"
+	quest.797C21BCB3423DD9.quest_desc: [
+		"If you die, your items are stored in a &7Gravestone&r where you fell. Break it to get everything back."
+		"Worlds are automatically backed up by &bSimple Backups&r."
+	]
+	quest.797C21BCB3423DD9.title: "Grave Matters"
+	quest.79B897F90D7249B7.quest_desc: [
+		"Glacio orbits another star entirely. You have truly gone celestial."
+	]
+	quest.79B897F90D7249B7.title: "Another Star"
+	quest.79F4E28F7FC0BFAC.quest_desc: [
+		"Access your network from anywhere. Add an &eAE2 Wireless Access Point&r and a Quantum Bridge card for unlimited range."
+	]
+	quest.79F4E28F7FC0BFAC.title: "Wireless Universal Terminal"
+	quest.7A63CB1CE404677C.quest_desc: [
+		"You need an iron-tier &6Foundry&r pickaxe to mine them. Diamonds become &bReinforced Alloy&r in Mekanism. Save a few."
+	]
+	quest.7A63CB1CE404677C.title: "Shiny!"
+	quest.7A8650DCF56D6F0E.quest_desc: [
+		"Kill mobs with it to fill &eSoul Jars&r for mob seeds."
+	]
+	quest.7A8650DCF56D6F0E.title: "Soul Dagger"
+	quest.7ABE6110FEF890A8.quest_desc: [
+		"Configure machine sides, rotate blocks and empty tanks. Shift-right-click to change modes."
+	]
+	quest.7ABE6110FEF890A8.title: "Configurator"
+	quest.7CC2D5DFD104FAD3.quest_desc: [
+		"Mekanism's wireless storage network. A fine alternative (or companion) to AE2."
+	]
+	quest.7CC2D5DFD104FAD3.title: "QIO: Quantum Item Orchestration"
+	quest.7CC8D1750BA181D9.quest_desc: [
+		"Flat, glowing, single-colour blocks. Great for clean lighting and accents."
+	]
+	quest.7CC8D1750BA181D9.title: "AntiBlocks"
+	quest.7CFF7ED8F1DDCBC3.quest_desc: [
+		"Sleep to skip the night and set your spawn point."
+	]
+	quest.7CFF7ED8F1DDCBC3.title: "A Place to Sleep"
+	quest.7D8E96E810C457B0.quest_desc: [
+		"Open the &bFTB Chunks&r map (&eJ&r) and drag-select chunks to &aclaim&r them."
+		"&eShift-drag&r (or right-click a claimed chunk) to &6force-load&r it so your machines keep running while you are away."
+		""
+		"Playing with friends? Make a team with &e/ftbteams party create <name>&r."
+	]
+	quest.7D8E96E810C457B0.title: "Stake Your Claim"
+	quest.7EF3136EA0A37B0C.quest_desc: [
+		"The frame for most Mekanism machines. Needs &eSteel Plates&r cast in The Foundry."
+	]
+	quest.7EF3136EA0A37B0C.title: "Steel Casing"
+}

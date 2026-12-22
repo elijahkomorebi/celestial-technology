@@ -1,0 +1,12 @@
+name = "Applied Generators"
+filename = "applied-generators-0.3.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y1qmWFWM/versions/o1zHlvkF/applied-generators-0.3.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "34c0737d0f4d95abda8e407c212a078c4e11be6cfa74508af862bca7f00b0dfe66c420e471c85af9a95b9ee96ed775a672dd42ae7fee42a311dbcc3e1568b4f9"
+
+[update.modrinth]
+mod-id = "y1qmWFWM"
+version = "o1zHlvkF"

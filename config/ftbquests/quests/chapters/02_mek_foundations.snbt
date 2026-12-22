@@ -1,0 +1,389 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_mek_foundations"
+	icon: { id: "mekanism:metallurgic_infuser" }
+	id: "730528EE5410FAAF"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "042988DF0DF595C1"
+			dependencies: ["17F333C7C8970B14", "14D22734A94C1BDA"]
+			icon: { id: "mekanism:ingot_osmium" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "0F62B9D606A86719", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "54E8FEFAA0595D25", type: "xp", xp: 10 }
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "4DA5A6A7D9DA0941"
+			dependencies: ["17F333C7C8970B14", "042988DF0DF595C1"]
+			tasks: [
+				{ id: "3BF3FDB8BD98465F", type: "item", item: { count: 1, id: "mekanism:ingot_osmium" }, count: 16L }
+			]
+			rewards: [
+				{ id: "517FA4B1B4E6E814", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 0.00d
+		}
+		{
+			id: "3C0234178DFE2579"
+			dependencies: ["4DA5A6A7D9DA0941"]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{ id: "39853AD3F5F31F41", type: "item", item: { count: 1, id: "mekanism:metallurgic_infuser" }, count: 1L }
+			]
+			rewards: [
+				{ id: "22BFD84846C5BEC1", type: "xp", xp: 50 }
+			]
+			x: 4.00d
+			y: -0.79d
+		}
+		{
+			id: "6E10D8FC4E9363AF"
+			dependencies: ["4DA5A6A7D9DA0941"]
+			tasks: [
+				{ id: "158500BC33F6EA45", type: "item", item: { count: 1, id: "mekanismgenerators:heat_generator" }, count: 1L }
+			]
+			rewards: [
+				{ id: "0BD52233329A59AC", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 0.79d
+		}
+		{
+			id: "4AE65F319456376A"
+			dependencies: ["6E10D8FC4E9363AF"]
+			optional: true
+			tasks: [
+				{ id: "1BC4DE6B89E33EA3", type: "item", item: { count: 1, id: "mekanismgenerators:solar_generator" }, count: 1L }
+			]
+			rewards: [
+				{ id: "6803C81861C19FC4", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 1.29d
+		}
+		{
+			id: "2922D01265EFF421"
+			dependencies: ["6E10D8FC4E9363AF"]
+			tasks: [
+				{ id: "1173DC76D52B886B", type: "item", item: { count: 1, id: "mekanism:basic_universal_cable" }, count: 8L }
+			]
+			rewards: [
+				{ id: "47E288809FF453F1", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: 2.74d
+		}
+		{
+			id: "2F1C11EBD8FBA3C7"
+			dependencies: ["2922D01265EFF421"]
+			tasks: [
+				{ id: "5C316E79F80AEA16", type: "item", item: { count: 1, id: "mekanism:basic_energy_cube" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1AB129C2D3880B89", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 2.56d
+		}
+		{
+			id: "67A16FA7729BB124"
+			dependencies: ["3C0234178DFE2579"]
+			icon: { id: "mekanism:ingot_steel" }
+			tasks: [
+				{ id: "30B59600B29137E1", type: "item", count: 16L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" } } }
+			]
+			rewards: [
+				{ id: "68B8EA65F5E8FB99", type: "xp", xp: 50 }
+				{ id: "30E758C9E0A66CE0", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }
+			]
+			x: 6.00d
+			y: -3.06d
+		}
+		{
+			id: "7EF3136EA0A37B0C"
+			dependencies: ["67A16FA7729BB124"]
+			tasks: [
+				{ id: "28388003084BFDC6", type: "item", item: { count: 1, id: "mekanism:steel_casing" }, count: 2L }
+			]
+			rewards: [
+				{ id: "129276901B740C84", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -3.24d
+		}
+		{
+			id: "39FF7C7A4FBA5CF6"
+			dependencies: ["3C0234178DFE2579"]
+			tasks: [
+				{ id: "70D52A296458135F", type: "item", item: { count: 1, id: "mekanism:basic_control_circuit" }, count: 4L }
+			]
+			rewards: [
+				{ id: "375E75CBEB56F8CC", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -1.61d
+		}
+		{
+			id: "0C3F1B3F1F83639E"
+			dependencies: ["7EF3136EA0A37B0C", "39FF7C7A4FBA5CF6"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "3AB58E936D728D75", type: "item", item: { count: 1, id: "mekanism:enrichment_chamber" }, count: 1L }
+			]
+			rewards: [
+				{ id: "7BEBAB7AB6A86061", type: "xp", xp: 75 }
+			]
+			x: 10.00d
+			y: -2.79d
+		}
+		{
+			id: "64CEDFFCA52CA665"
+			dependencies: ["0C3F1B3F1F83639E"]
+			tasks: [
+				{ id: "3CD90E6A6C1D1DCA", type: "item", item: { count: 1, id: "mekanism:energized_smelter" }, count: 1L }
+			]
+			rewards: [
+				{ id: "73CBF8112EEBA21F", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: -5.06d
+		}
+		{
+			id: "0FBE227DFD50ECD8"
+			dependencies: ["64CEDFFCA52CA665"]
+			optional: true
+			tasks: [
+				{ id: "4B97A2B59FD863D7", type: "item", item: { count: 1, id: "mekanism:crusher" }, count: 1L }
+			]
+			rewards: [
+				{ id: "5B415B6AD56382CD", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: -5.06d
+		}
+		{
+			id: "3FDF2AB2B6147B30"
+			dependencies: ["0FBE227DFD50ECD8"]
+			optional: true
+			tasks: [
+				{ id: "22DEA6905AC72A31", type: "item", item: { count: 1, id: "mekanism:precision_sawmill" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1B012E34D466FB6D", type: "xp", xp: 25 }
+			]
+			x: 16.00d
+			y: -5.06d
+		}
+		{
+			id: "61ECCCEC00B2978B"
+			dependencies: ["0C3F1B3F1F83639E"]
+			tasks: [
+				{ id: "478C37E214DA9A86", type: "item", item: { count: 1, id: "mekanism:osmium_compressor" }, count: 1L }
+			]
+			rewards: [
+				{ id: "37267D9E660C3FC4", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: -3.61d
+		}
+		{
+			id: "1758CBB3DC301292"
+			dependencies: ["61ECCCEC00B2978B"]
+			optional: true
+			tasks: [
+				{ id: "760D274773C6822A", type: "item", item: { count: 1, id: "mekanism:combiner" }, count: 1L }
+			]
+			rewards: [
+				{ id: "6939320BEFE0C9F3", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: -3.61d
+		}
+		{
+			id: "37905F46A291BDDD"
+			dependencies: ["3C0234178DFE2579"]
+			tasks: [
+				{ id: "0780BCECB824B566", type: "item", item: { count: 1, id: "mekanism:alloy_infused" }, count: 8L }
+			]
+			rewards: [
+				{ id: "4223A2EBE424B196", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -0.16d
+		}
+		{
+			id: "44B37132FEA0C0D4"
+			dependencies: ["37905F46A291BDDD", "39FF7C7A4FBA5CF6"]
+			tasks: [
+				{ id: "11F78BDC36C947DB", type: "item", item: { count: 1, id: "mekanism:advanced_control_circuit" }, count: 4L }
+			]
+			rewards: [
+				{ id: "3C94857A3AD217D5", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: -1.06d
+		}
+		{
+			id: "09622E9685E8B593"
+			dependencies: ["37905F46A291BDDD"]
+			tasks: [
+				{ id: "3A4E4F46A85C092D", type: "item", item: { count: 1, id: "mekanism:alloy_reinforced" }, count: 4L }
+			]
+			rewards: [
+				{ id: "76E4BA103ECD6C07", type: "xp", xp: 25 }
+			]
+			x: 8.00d
+			y: 0.39d
+		}
+		{
+			id: "52200F83C9B85F1B"
+			dependencies: ["09622E9685E8B593", "44B37132FEA0C0D4"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "73A41CCB52DBE462", type: "item", item: { count: 1, id: "mekanism:elite_control_circuit" }, count: 4L }
+			]
+			rewards: [
+				{ id: "3F1909CF947A81D8", type: "xp", xp: 100 }
+			]
+			x: 10.00d
+			y: 0.11d
+		}
+		{
+			id: "4079ADBBEE49FF96"
+			dependencies: ["09622E9685E8B593"]
+			tasks: [
+				{ id: "16C5D9583962FB3D", type: "item", item: { count: 1, id: "mekanism:alloy_atomic" }, count: 4L }
+			]
+			rewards: [
+				{ id: "7DBBED0D2A47B855", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: 1.56d
+		}
+		{
+			id: "56053A0CCEF925E3"
+			dependencies: ["0C3F1B3F1F83639E"]
+			tasks: [
+				{ id: "0757F6A59708ED3F", type: "item", item: { count: 1, id: "mekanism:upgrade_speed" }, count: 1L }
+				{ id: "7FC023D9B98540FE", type: "item", item: { count: 1, id: "mekanism:upgrade_energy" }, count: 1L }
+			]
+			rewards: [
+				{ id: "53D1E4C2B3F46CD7", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: -2.16d
+		}
+		{
+			id: "4A83DEEF9955DEEA"
+			dependencies: ["56053A0CCEF925E3"]
+			tasks: [
+				{ id: "0FAD42DB01CA2567", type: "item", item: { count: 1, id: "mekanism:basic_tier_installer" }, count: 1L }
+			]
+			rewards: [
+				{ id: "24F1A4BF1EC4EA69", type: "xp", xp: 25 }
+			]
+			x: 14.00d
+			y: -2.16d
+		}
+		{
+			id: "33970A8B3304EF55"
+			dependencies: ["4A83DEEF9955DEEA"]
+			icon: { id: "mekanism:basic_smelting_factory" }
+			tasks: [
+				{ id: "31CC8684A42ED6D0", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:mek_factories)" } } }
+			]
+			rewards: [
+				{ id: "2FA3CC474ADCC84A", type: "xp", xp: 25 }
+			]
+			x: 16.00d
+			y: -2.16d
+		}
+		{
+			id: "7ABE6110FEF890A8"
+			dependencies: ["7EF3136EA0A37B0C"]
+			tasks: [
+				{ id: "2AC43E46BD753FB1", type: "item", item: { count: 1, id: "mekanism:configurator" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1F427108EB700FE3", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -4.24d
+		}
+		{
+			id: "35D20B4FADE1666C"
+			dependencies: ["4079ADBBEE49FF96"]
+			optional: true
+			tasks: [
+				{ id: "4CEFD1530A5EF7C1", type: "item", item: { count: 1, id: "mekanism:atomic_disassembler" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1DFD0DF33F7146FE", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: 0.74d
+		}
+		{
+			id: "53599502D02B31C4"
+			dependencies: ["44B37132FEA0C0D4"]
+			tasks: [
+				{ id: "2E8AB50CC5CA346E", type: "item", item: { count: 1, id: "mekanism:electrolytic_separator" }, count: 1L }
+			]
+			rewards: [
+				{ id: "4CF38ABD48D02CEE", type: "xp", xp: 25 }
+			]
+			x: 10.00d
+			y: -1.34d
+		}
+		{
+			id: "50A49EAA3934FFED"
+			dependencies: ["53599502D02B31C4"]
+			tasks: [
+				{ id: "10193E6F1368CF61", type: "item", item: { count: 1, id: "mekanism:jetpack" }, count: 1L }
+			]
+			rewards: [
+				{ id: "3D1EB8640AF2B23E", type: "xp", xp: 75 }
+			]
+			x: 12.00d
+			y: -0.71d
+		}
+		{
+			id: "24F5EBD3D5A07F95"
+			dependencies: ["4079ADBBEE49FF96"]
+			shape: "hexagon"
+			tasks: [
+				{ id: "07A9DCF1AF8872A8", type: "item", item: { count: 1, id: "mekanism:digital_miner" }, count: 1L }
+			]
+			rewards: [
+				{ id: "717DBEE98863A050", type: "xp", xp: 150 }
+			]
+			x: 12.00d
+			y: 2.19d
+		}
+		{
+			id: "49CDE9633EB8FE50"
+			dependencies: ["4079ADBBEE49FF96"]
+			optional: true
+			tasks: [
+				{ id: "165A849D2FEEE7F6", type: "item", item: { count: 1, id: "mekanism:robit" }, count: 1L }
+			]
+			rewards: [
+				{ id: "62D9C13416B16311", type: "xp", xp: 25 }
+			]
+			x: 12.00d
+			y: 3.64d
+		}
+	]
+}

@@ -1,0 +1,202 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "08_logistics"
+	icon: { id: "laserio:laser_node" }
+	id: "434E87153BA0177A"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "11FD416817943452"
+			dependencies: ["5DE7318A2B2A27BF"]
+			icon: { id: "laserio:laser_node" }
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "170EB412FDA1A1FC", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "330A40F41E1BE3FF", type: "xp", xp: 10 }
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "43D0C2C6BCC5204D"
+			dependencies: ["67A16FA7729BB124", "11FD416817943452"]
+			tasks: [
+				{ id: "7833F8B4E5B35427", type: "item", item: { count: 1, id: "laserio:laser_node" }, count: 2L }
+				{ id: "2CEDCF4BD4CAE525", type: "item", item: { count: 1, id: "laserio:laser_wrench" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1F992D6A6413588C", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: -3.62d
+		}
+		{
+			id: "40F1D279EC15B4A2"
+			dependencies: ["43D0C2C6BCC5204D"]
+			tasks: [
+				{ id: "4E9FE88A2222938E", type: "item", item: { count: 1, id: "laserio:card_item" }, count: 2L }
+				{ id: "3E0A3537B49D3181", type: "item", item: { count: 1, id: "laserio:card_fluid" }, count: 1L }
+				{ id: "22B4678CE0093167", type: "item", item: { count: 1, id: "laserio:card_energy" }, count: 1L }
+			]
+			rewards: [
+				{ id: "01B784E6DDF38495", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: -5.32d
+		}
+		{
+			id: "267DB685A1D4BC6D"
+			dependencies: ["40F1D279EC15B4A2", "3E37A55DC0060FA1"]
+			optional: true
+			tasks: [
+				{ id: "1E3A10C6067B6995", type: "item", item: { count: 1, id: "laserio:card_chemical" }, count: 1L }
+			]
+			rewards: [
+				{ id: "1FFD43D04A80B5F4", type: "xp", xp: 25 }
+			]
+			x: 6.00d
+			y: -5.32d
+		}
+		{
+			id: "189C40DD84461B32"
+			dependencies: ["43D0C2C6BCC5204D"]
+			optional: true
+			tasks: [
+				{ id: "5B9789012696BD7B", type: "item", item: { count: 1, id: "sfm:manager" }, count: 1L }
+				{ id: "7CE59F51A9D6FCDC", type: "item", item: { count: 1, id: "sfm:cable" }, count: 16L }
+				{ id: "664E9DE77BED474D", type: "item", item: { count: 1, id: "sfm:disk" }, count: 1L }
+			]
+			rewards: [
+				{ id: "73C913D45F64DAEC", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: -3.87d
+		}
+		{
+			id: "0FA5477A92EBB7B7"
+			dependencies: ["1ABC55192D3FCF0C", "11FD416817943452"]
+			tasks: [
+				{ id: "503E9973DB96CD9D", type: "item", item: { count: 1, id: "sophisticatedstorage:controller" }, count: 1L }
+			]
+			rewards: [
+				{ id: "4CB03D494040700D", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: -2.17d
+		}
+		{
+			id: "669850D9E1266747"
+			dependencies: ["5DE7318A2B2A27BF", "11FD416817943452"]
+			icon: { id: "simplemagnets:basicmagnet" }
+			optional: true
+			tasks: [
+				{ id: "6778D34B467E2F34", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:magnets)" } } }
+			]
+			rewards: [
+				{ id: "38169094AAB5A124", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: -0.73d
+		}
+		{
+			id: "35811B25300DD9C3"
+			dependencies: ["5DE7318A2B2A27BF", "11FD416817943452"]
+			optional: true
+			tasks: [
+				{ id: "51DD1C87246F8130", type: "item", item: { count: 1, id: "torchmaster:megatorch" }, count: 1L }
+			]
+			rewards: [
+				{ id: "181E60603FE1A246", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 0.72d
+		}
+		{
+			id: "48F405A558423BD5"
+			dependencies: ["67A16FA7729BB124", "11FD416817943452"]
+			optional: true
+			tasks: [
+				{ id: "2299E716C732FE1D", type: "item", item: { count: 1, id: "buildinggadgets2:gadget_building" }, count: 1L }
+			]
+			rewards: [
+				{ id: "4828E9DD8D55C941", type: "xp", xp: 25 }
+			]
+			x: 2.00d
+			y: 2.17d
+		}
+		{
+			id: "44C70B7247BF9BC0"
+			dependencies: ["11FD416817943452"]
+			optional: true
+			tasks: [
+				{ id: "43471A6D7774C54C", type: "item", item: { count: 1, id: "rechiseled:chisel" }, count: 1L }
+			]
+			rewards: [
+				{ id: "50B44FF31625D689", type: "xp", xp: 15 }
+			]
+			x: 2.00d
+			y: 3.62d
+		}
+		{
+			id: "564E2149EDC324DB"
+			dependencies: ["44C70B7247BF9BC0"]
+			icon: { id: "chipped:mason_table" }
+			optional: true
+			tasks: [
+				{ id: "1EA38A0E4FAB66DE", type: "item", count: 1L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:chipped_workbenches)" } } }
+			]
+			rewards: [
+				{ id: "5E88229EFE78CF8A", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 1.93d
+		}
+		{
+			id: "532E6CBC593B6403"
+			dependencies: ["44C70B7247BF9BC0"]
+			icon: { id: "xtonesreworked:xtone_tile" }
+			optional: true
+			tasks: [
+				{ id: "1F2E72B8363F7ED7", type: "item", count: 16L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:xtones)" } } }
+			]
+			rewards: [
+				{ id: "6FBE039C7D3646A2", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 3.38d
+		}
+		{
+			id: "7CC8D1750BA181D9"
+			dependencies: ["44C70B7247BF9BC0"]
+			icon: { id: "antiblocksrechiseled:wool_white" }
+			optional: true
+			tasks: [
+				{ id: "6AFCD767232A1746", type: "item", count: 16L, item: { count: 1, id: "ftbfiltersystem:smart_filter", components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(celestial:antiblocks)" } } }
+			]
+			rewards: [
+				{ id: "04E235425C9B96AF", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 4.83d
+		}
+		{
+			id: "5D00F8B28E07AF40"
+			dependencies: ["44C70B7247BF9BC0"]
+			optional: true
+			tasks: [
+				{ id: "56759011C2FDFDF8", type: "item", item: { count: 1, id: "framedblocks:framed_hammer" }, count: 1L }
+				{ id: "12AC7AF4BD4E121D", type: "item", item: { count: 1, id: "framedblocks:framed_cube" }, count: 8L }
+			]
+			rewards: [
+				{ id: "16D888F2D6230543", type: "xp", xp: 25 }
+			]
+			x: 4.00d
+			y: 6.28d
+		}
+	]
+}
