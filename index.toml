@@ -70,7 +70,7 @@ hash = "0d566301c148cb2f4b2f1e9cd94b8e99b97a129dcf23bad4df65b7b08fbc78c4"
 
 [[files]]
 file = "config/mobchampions-common.toml"
-hash = "b10936f236423eb00ffa407e2071bc53e208e8567977202e33c6e412b61bf8cb"
+hash = "1f01700991cd0444e6be137513529fc6e30b767f92adfdd66d6579b04a17f6da"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"

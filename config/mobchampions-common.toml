@@ -19,7 +19,7 @@
 	#If true, baby variants of entities will not spawn as champions.
 	disableBabyChampions = false
 	#If true, a message will be broadcast to players in the configurable range when a champion spawns.
-	enableSpawnMessage = true
+	enableSpawnMessage = false
 	#Minimum champion rank required to trigger a spawn message.
 	#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
 	spawnMessageMinimumRank = "EPIC"
